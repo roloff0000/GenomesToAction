@@ -1,0 +1,10 @@
+Resistance gene	Identity	Alignment Length/Gene Length	Coverage	Position in reference	Contig	Position in contig	Phenotype	Accession no.
+ant(2'')-Ia	100.00	534/534	100.0	1..534	contig_38 [strain=CRABn35] [gcode=11] [topology=linear]	64..597	Gentamicin, Tobramycin	X04555
+aph(3')-VIa	100.00	760/780	97.43589743589743	21..780	contig_50 [strain=CRABn35] [gcode=11] [topology=linear]	1..760	Kanamycin, Neomycin, Paromomycin, Ribostamycin, Butirosin, Gentamicin, Amikacin	X07753
+blaOXA-429	100.00	825/825	100.0	1..825	contig_6 [strain=CRABn35] [gcode=11] [topology=linear]	154519..155343	Unknown Beta-lactam	KM979376
+blaADC-25	96.62	1153/1152	99.91319444444444	1..1152	contig_20 [strain=CRABn35] [gcode=11] [topology=linear]	63537..64688	Unknown Beta-lactam	EF016355
+blaNDM-1	100.00	793/813	97.539975399754	21..813	contig_32 [strain=CRABn35] [gcode=11] [topology=linear]	1..793	Amoxicillin, Amoxicillin+Clavulanic acid, Ampicillin, Ampicillin+Clavulanic acid, Cefepime, Cefixime, Cefotaxime, Cefoxitin, Ceftazidime, Ceftazidime+Avibactam, Ertapenem, Imipenem, Meropenem, Piperacillin, Piperacillin+Tazobactam, Temocillin	FN396876
+blaOXA-58	100.00	843/843	100.0	1..843	contig_49 [strain=CRABn35] [gcode=11] [topology=linear]	28..870	Amoxicillin, Amoxicillin+Clavulanic acid, Ampicillin, Ampicillin+Clavulanic acid, Imipenem, Meropenem	AY665723
+msr(E)	100.00	1476/1476	100.0	1..1476	contig_33 [strain=CRABn35] [gcode=11] [topology=linear]	5141..6616	Erythromycin, Azithromycin, Quinupristin, Pristinamycin IA, Virginiamycin S	FR751518
+mph(E)	100.00	885/885	100.0	1..885	contig_33 [strain=CRABn35] [gcode=11] [topology=linear]	6672..7556	Erythromycin	DQ839391
+sul2	100.00	816/816	100.0	1..816	contig_40 [strain=CRABn35] [gcode=11] [topology=linear]	556..1371	Sulfamethoxazole	AY034138
