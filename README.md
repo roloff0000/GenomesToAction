@@ -1,5 +1,5 @@
 <span style="color:white">
-<img height=100 src="https://www.sib.swiss/sites/default/files/2023-08/sib_logo2023.jpg" /><img height=100 src="https://www.sib.swiss/training/storage/rMRda0SEcL0cASDmU3BMllIo6H7kpOCZWDQ5k8dt.png" />
+<img height=150 src="https://www.sib.swiss/sites/default/files/2023-08/sib_logo2023.jpg" /><img height=150 src="https://www.sib.swiss/training/storage/rMRda0SEcL0cASDmU3BMllIo6H7kpOCZWDQ5k8dt.png" />
 
 
 <img width="726" height="454" alt="image" src="https://github.com/user-attachments/assets/d974efa1-bbc5-45e9-bb55-39aca127c7eb" />
