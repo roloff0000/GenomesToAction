@@ -1,0 +1,13 @@
+#mpa_vJun23_CHOCOPhlAnSGB_202307
+#/usr/local/bin/metaphlan ERR14098232_r1.fastq.gz,ERR14098232_r2.fastq.gz --input_type fastq --nproc 16 --index mpa_vJun23_CHOCOPhlAnSGB_202307 --bowtie2db /shares/amr.imm.uzh/bioinfo/databases/metaphlan/Metaphlan4_Jun23 --bowtie2out ERR14098232.bowtie2.bz2 -o ERR14098232_profiled_metagenome.txt
+#1715262 reads processed
+#SampleID	Metaphlan_Analysis
+#clade_name	NCBI_tax_id	relative_abundance	additional_species
+k__Bacteria	2	100.0	
+k__Bacteria|p__Bacteroidota	2|976	100.0	
+k__Bacteria|p__Bacteroidota|c__Flavobacteriia	2|976|117743	100.0	
+k__Bacteria|p__Bacteroidota|c__Flavobacteriia|o__Flavobacteriales	2|976|117743|200644	100.0	
+k__Bacteria|p__Bacteroidota|c__Flavobacteriia|o__Flavobacteriales|f__Flavobacteriaceae	2|976|117743|200644|49546	100.0	
+k__Bacteria|p__Bacteroidota|c__Flavobacteriia|o__Flavobacteriales|f__Flavobacteriaceae|g__Capnocytophaga	2|976|117743|200644|49546|1016	100.0	
+k__Bacteria|p__Bacteroidota|c__Flavobacteriia|o__Flavobacteriales|f__Flavobacteriaceae|g__Capnocytophaga|s__Capnocytophaga_canimorsus	2|976|117743|200644|49546|1016|28188	100.0	
+k__Bacteria|p__Bacteroidota|c__Flavobacteriia|o__Flavobacteriales|f__Flavobacteriaceae|g__Capnocytophaga|s__Capnocytophaga_canimorsus|t__SGB2926	2|976|117743|200644|49546|1016|28188|	100.0	
