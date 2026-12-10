@@ -1,0 +1,18 @@
+Resistance gene	Identity	Alignment Length/Gene Length	Coverage	Position in reference	Contig	Position in contig	Phenotype	Accession no.
+aph(3')-XV	100.00	795/795	100.0	1..795	contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear]	25810..26604	Unknown Aminoglycoside	Y18050
+aadA1	100.00	792/792	100.0	1..792	contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear]	24902..25693	Spectinomycin, Streptomycin	JX185132
+aadA2b	99.87	780/780	100.0	1..780	contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear]	59743..60522	Spectinomycin, Streptomycin	D43625
+aac(6')-Ib3	99.64	555/555	100.0	1..555	contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear]	26675..27229	Amikacin, Tobramycin	X60321
+ant(2'')-Ia	100.00	534/534	100.0	1..534	contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear]	60592..61125	Gentamicin, Tobramycin	X04555
+blaACT-7	99.56	1146/1146	100.0	1..1146	contig_1 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear]	1235070..1236215	Amoxicillin, Amoxicillin+Clavulanic acid, Ampicillin, Ampicillin+Clavulanic acid, Cefotaxime, Cefoxitin, Ceftazidime, Piperacillin, Piperacillin+Tazobactam, Ticarcillin, Ticarcillin+Clavulanic acid	FJ237368
+blaCTX-M-9	100.00	876/876	100.0	1..876	contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear]	19720..20595	Amoxicillin, Ampicillin, Aztreonam, Cefepime, Cefotaxime, Ceftazidime, Ceftriaxone, Piperacillin, Ticarcillin	AF174129
+blaSHV-12	100.00	861/861	100.0	1..861	contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear]	32518..33378	Amoxicillin, Ampicillin, Aztreonam, Cefepime, Cefotaxime, Ceftazidime, Ceftriaxone, Piperacillin, Ticarcillin	KF976405
+blaVIM-1	100.00	801/801	100.0	1..801	contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear]	27337..28137	Amoxicillin, Amoxicillin+Clavulanic acid, Ampicillin, Ampicillin+Clavulanic acid, Cefepime, Cefixime, Cefotaxime, Cefoxitin, Ceftazidime, Ertapenem, Imipenem, Meropenem, Piperacillin, Piperacillin+Tazobactam	Y18050
+mcr-9.2	100.00	1623/1623	100.0	1..1623	contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear]	13324..14946	Colistin	MN164032
+fosA	96.24	426/426	100.0	1..426	contig_1 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear]	1067052..1067477	Fosfomycin	AEXB01000013
+catB2	100.00	633/633	100.0	1..633	contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear]	24217..24849	Chloramphenicol	AF047479
+OqxB	88.53	3120/3153	98.95337773549001	1..3120	contig_1 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear]	3190952..3194071	Chloramphenicol, Nalidixic acid, Ciprofloxacin, Trimethoprim	EU370913
+OqxA	86.83	1177/1176	99.91496598639455	1..1176	contig_1 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear]	3189753..3190928	Chloramphenicol, Nalidixic acid, Ciprofloxacin, Trimethoprim	EU370913
+sul1	100.00	840/840	100.0	1..840	contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear]	58399..59238	Sulfamethoxazole	U12338
+sul1	100.00	840/840	100.0	1..840	contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear]	22868..23707	Sulfamethoxazole	U12338
+tet(A)	94.92	1200/1200	100.0	1..1200	contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear]	40584..41783	Doxycycline, Tetracycline	AJ517790

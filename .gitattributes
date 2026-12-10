@@ -1,0 +1,8 @@
+/Exercise4_Res1/reads/CRABn35_R1.fastq.gz filter=lfs diff=lfs merge=lfs -text
+/Exercise4_Res1/reads/CRABn35_R2.fastq.gz filter=lfs diff=lfs merge=lfs -text
+/Exercise4_Res1/reads/ERR14098232_1.fastq.gz filter=lfs diff=lfs merge=lfs -text
+/Exercise4_Res1/reads/ERR14098232_2.fastq.gz filter=lfs diff=lfs merge=lfs -text
+/Exercise4_Res1/reads/ST4110Camera_R1.fastq.gz filter=lfs diff=lfs merge=lfs -text
+/Exercise4_Res1/reads/ST4110Camera_R2.fastq.gz filter=lfs diff=lfs merge=lfs -text
+/Exercise4_Res1/reads/ST4110CellPhone_R1.fastq.gz filter=lfs diff=lfs merge=lfs -text
+/Exercise4_Res1/reads/ST4110CellPhone_R2.fastq.gz filter=lfs diff=lfs merge=lfs -text

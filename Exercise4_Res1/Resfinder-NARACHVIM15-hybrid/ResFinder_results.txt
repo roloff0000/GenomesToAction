@@ -1,0 +1,1300 @@
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                  Aminoglycoside                                                                                                                   |
++-------------------+------------+--------------------------------+------------+-------------------------+-------------------------------------------------------------------+----------------------+-----------------------------+-----------------+
+| Resistance gene   |   Identity | Alignment Length/Gene Length   |   Coverage | Position in reference   | Contig                                                            | Position in contig   | Phenotype                   | Accession no.   |
+|-------------------+------------+--------------------------------+------------+-------------------------+-------------------------------------------------------------------+----------------------+-----------------------------+-----------------|
+| aph(3')-XV        |   100      | 795/795                        |        100 | 1..795                  | contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear] | 25810..26604         | Unknown Aminoglycoside      | Y18050          |
+| aadA1             |   100      | 792/792                        |        100 | 1..792                  | contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear] | 24902..25693         | Spectinomycin, Streptomycin | JX185132        |
+| aadA2b            |    99.8718 | 780/780                        |        100 | 1..780                  | contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear] | 59743..60522         | Spectinomycin, Streptomycin | D43625          |
+| aac(6')-Ib3       |    99.6396 | 555/555                        |        100 | 1..555                  | contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear] | 26675..27229         | Amikacin, Tobramycin        | X60321          |
+| ant(2'')-Ia       |   100      | 534/534                        |        100 | 1..534                  | contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear] | 60592..61125         | Gentamicin, Tobramycin      | X04555          |
++-------------------+------------+--------------------------------+------------+-------------------------+-------------------------------------------------------------------+----------------------+-----------------------------+-----------------+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                                                                                                              Beta-lactam                                                                                                                                                                                                              |
++-------------------+------------+--------------------------------+------------+-------------------------+-------------------------------------------------------------------+----------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------+
+| Resistance gene   |   Identity | Alignment Length/Gene Length   |   Coverage | Position in reference   | Contig                                                            | Position in contig   | Phenotype                                                                                                                                                                                                       | Accession no.   |
+|-------------------+------------+--------------------------------+------------+-------------------------+-------------------------------------------------------------------+----------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------|
+| blaACT-7          |    99.5637 | 1146/1146                      |        100 | 1..1146                 | contig_1 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear] | 1235070..1236215     | Amoxicillin, Amoxicillin+Clavulanic acid, Ampicillin, Ampicillin+Clavulanic acid, Cefotaxime, Cefoxitin, Ceftazidime, Piperacillin, Piperacillin+Tazobactam, Ticarcillin, Ticarcillin+Clavulanic acid           | FJ237368        |
+| blaCTX-M-9        |   100      | 876/876                        |        100 | 1..876                  | contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear] | 19720..20595         | Amoxicillin, Ampicillin, Aztreonam, Cefepime, Cefotaxime, Ceftazidime, Ceftriaxone, Piperacillin, Ticarcillin                                                                                                   | AF174129        |
+| blaSHV-12         |   100      | 861/861                        |        100 | 1..861                  | contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear] | 32518..33378         | Amoxicillin, Ampicillin, Aztreonam, Cefepime, Cefotaxime, Ceftazidime, Ceftriaxone, Piperacillin, Ticarcillin                                                                                                   | KF976405        |
+| blaVIM-1          |   100      | 801/801                        |        100 | 1..801                  | contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear] | 27337..28137         | Amoxicillin, Amoxicillin+Clavulanic acid, Ampicillin, Ampicillin+Clavulanic acid, Cefepime, Cefixime, Cefotaxime, Cefoxitin, Ceftazidime, Ertapenem, Imipenem, Meropenem, Piperacillin, Piperacillin+Tazobactam | Y18050          |
++-------------------+------------+--------------------------------+------------+-------------------------+-------------------------------------------------------------------+----------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                             Colistin                                                                                                              |
++-------------------+------------+--------------------------------+------------+-------------------------+-------------------------------------------------------------------+----------------------+-------------+-----------------+
+| Resistance gene   |   Identity | Alignment Length/Gene Length   |   Coverage | Position in reference   | Contig                                                            | Position in contig   | Phenotype   | Accession no.   |
+|-------------------+------------+--------------------------------+------------+-------------------------+-------------------------------------------------------------------+----------------------+-------------+-----------------|
+| mcr-9.2           |        100 | 1623/1623                      |        100 | 1..1623                 | contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear] | 13324..14946         | Colistin    | MN164032        |
++-------------------+------------+--------------------------------+------------+-------------------------+-------------------------------------------------------------------+----------------------+-------------+-----------------+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                            Fosfomycin                                                                                                             |
++-------------------+------------+--------------------------------+------------+-------------------------+-------------------------------------------------------------------+----------------------+-------------+-----------------+
+| Resistance gene   |   Identity | Alignment Length/Gene Length   |   Coverage | Position in reference   | Contig                                                            | Position in contig   | Phenotype   | Accession no.   |
+|-------------------+------------+--------------------------------+------------+-------------------------+-------------------------------------------------------------------+----------------------+-------------+-----------------|
+| fosA              |    96.2441 | 426/426                        |        100 | 1..426                  | contig_1 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear] | 1067052..1067477     | Fosfomycin  | AEXB01000013    |
++-------------------+------------+--------------------------------+------------+-------------------------+-------------------------------------------------------------------+----------------------+-------------+-----------------+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                               Phenicol                                                                                                                |
++-------------------+------------+--------------------------------+------------+-------------------------+-------------------------------------------------------------------+----------------------+-----------------+-----------------+
+| Resistance gene   |   Identity | Alignment Length/Gene Length   |   Coverage | Position in reference   | Contig                                                            | Position in contig   | Phenotype       | Accession no.   |
+|-------------------+------------+--------------------------------+------------+-------------------------+-------------------------------------------------------------------+----------------------+-----------------+-----------------|
+| catB2             |        100 | 633/633                        |        100 | 1..633                  | contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear] | 24217..24849         | Chloramphenicol | AF047479        |
++-------------------+------------+--------------------------------+------------+-------------------------+-------------------------------------------------------------------+----------------------+-----------------+-----------------+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                                  Fluoroquinolone                                                                                                                                   |
++-------------------+------------+--------------------------------+------------+-------------------------+-------------------------------------------------------------------+----------------------+--------------------------------------------------------------+-----------------+
+| Resistance gene   |   Identity | Alignment Length/Gene Length   |   Coverage | Position in reference   | Contig                                                            | Position in contig   | Phenotype                                                    | Accession no.   |
+|-------------------+------------+--------------------------------+------------+-------------------------+-------------------------------------------------------------------+----------------------+--------------------------------------------------------------+-----------------|
+| OqxB              |    88.5256 | 3120/3153                      |    98.9534 | 1..3120                 | contig_1 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear] | 3190952..3194071     | Chloramphenicol, Nalidixic acid, Ciprofloxacin, Trimethoprim | EU370913        |
+| OqxA              |    86.8309 | 1177/1176                      |    99.915  | 1..1176                 | contig_1 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear] | 3189753..3190928     | Chloramphenicol, Nalidixic acid, Ciprofloxacin, Trimethoprim | EU370913        |
++-------------------+------------+--------------------------------+------------+-------------------------+-------------------------------------------------------------------+----------------------+--------------------------------------------------------------+-----------------+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                              Sulphonamide                                                                                                              |
++-------------------+------------+--------------------------------+------------+-------------------------+-------------------------------------------------------------------+----------------------+------------------+-----------------+
+| Resistance gene   |   Identity | Alignment Length/Gene Length   |   Coverage | Position in reference   | Contig                                                            | Position in contig   | Phenotype        | Accession no.   |
+|-------------------+------------+--------------------------------+------------+-------------------------+-------------------------------------------------------------------+----------------------+------------------+-----------------|
+| sul1              |        100 | 840/840                        |        100 | 1..840                  | contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear] | 58399..59238         | Sulfamethoxazole | U12338          |
+| sul1              |        100 | 840/840                        |        100 | 1..840                  | contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear] | 22868..23707         | Sulfamethoxazole | U12338          |
++-------------------+------------+--------------------------------+------------+-------------------------+-------------------------------------------------------------------+----------------------+------------------+-----------------+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                                                                  Tetracycline                                                                                                                   |
++-------------------+------------+--------------------------------+------------+-------------------------+-------------------------------------------------------------------+----------------------+---------------------------+-----------------+
+| Resistance gene   |   Identity | Alignment Length/Gene Length   |   Coverage | Position in reference   | Contig                                                            | Position in contig   | Phenotype                 | Accession no.   |
+|-------------------+------------+--------------------------------+------------+-------------------------+-------------------------------------------------------------------+----------------------+---------------------------+-----------------|
+| tet(A)            |    94.9167 | 1200/1200                      |        100 | 1..1200                 | contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear] | 40584..41783         | Doxycycline, Tetracycline | AJ517790        |
++-------------------+------------+--------------------------------+------------+-------------------------+-------------------------------------------------------------------+----------------------+---------------------------+-----------------+
+
+##################### aminoglycoside #####################
+aph(3')-XV, ID: 100.00 %, Alignment Length/Gene Length: 795/795, Coverage: 100.0, Positions in reference: 1..795, Contig name: contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear], Position: 25810..26604
+
+ATGACAGTCGCCCTCGACGAAGTATCTGAACTAAAGAATTTGCTTTCACCCTTGTTGGAT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+ATGACAGTCGCCCTCGACGAAGTATCTGAACTAAAGAATTTGCTTTCACCCTTGTTGGAT
+
+GAATGCACTTTTGAAGAAGTTGAGTATGGTCAGTCAGATGCTCGAGTGATTCGAGTTCTA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GAATGCACTTTTGAAGAAGTTGAGTATGGTCAGTCAGATGCTCGAGTGATTCGAGTTCTA
+
+TTTCCTGATCGCAATACCGCGTATCTAAAGTACGCCTCCGGATCTTCTGCTCAAGAAATT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TTTCCTGATCGCAATACCGCGTATCTAAAGTACGCCTCCGGATCTTCTGCTCAAGAAATT
+
+CTTCAAGAGCATCAGCGCACTAGATGGCTCAGAACACGAGCTCTCGTACCGGAAGTGATC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CTTCAAGAGCATCAGCGCACTAGATGGCTCAGAACACGAGCTCTCGTACCGGAAGTGATC
+
+TCATATGTCTCGACTTCAACTGTCACCATCCTGTTGACAAAAGCATTGATTGGCCACAAT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TCATATGTCTCGACTTCAACTGTCACCATCCTGTTGACAAAAGCATTGATTGGCCACAAT
+
+GCCGCTGACGCCGCAGATGCAGATCCAGTTATTGTTGTTGCAGAGATGGCACGAGCGTTA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GCCGCTGACGCCGCAGATGCAGATCCAGTTATTGTTGTTGCAGAGATGGCACGAGCGTTA
+
+CGCGACCTCCATTCGATCTCGCCTGACGATTGCCCATTCGACGAAAGGCTCCACCTGCGA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CGCGACCTCCATTCGATCTCGCCTGACGATTGCCCATTCGACGAAAGGCTCCACCTGCGA
+
+CTGAAGCTGGCTTCGGGCCGTTTGGAAGCCGGGTTAGTTGATGAGGAGGACTTTGATCAC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CTGAAGCTGGCTTCGGGCCGTTTGGAAGCCGGGTTAGTTGATGAGGAGGACTTTGATCAC
+
+GCAAGGCAAGGCATGCTGGCGCGGGATGTTTACGAGCAACTTTTTATACAAATGCCTGGA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GCAAGGCAAGGCATGCTGGCGCGGGATGTTTACGAGCAACTTTTTATACAAATGCCTGGA
+
+GCGGAGCAGCTGGTAGTCACACATGGCGACGCCTGTCCCGAGAACTTCATCTTCCAAGGT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GCGGAGCAGCTGGTAGTCACACATGGCGACGCCTGTCCCGAGAACTTCATCTTCCAAGGT
+
+AATGCCTTCGTCGGCTTCATAGACTGCGGTCGGGTCGGGCTTGCCGATAAGTATCAAGAC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AATGCCTTCGTCGGCTTCATAGACTGCGGTCGGGTCGGGCTTGCCGATAAGTATCAAGAC
+
+CTGGCGCTTGCATCGAGAAACATTGACGCGGTATTTGGACCAGAACTCACTAACCAGTTC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CTGGCGCTTGCATCGAGAAACATTGACGCGGTATTTGGACCAGAACTCACTAACCAGTTC
+
+TTCATCGAGTATGGAGAGCCAAATCCGAACATAGCTAAGATTGAGTACTACCGGATCTTG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TTCATCGAGTATGGAGAGCCAAATCCGAACATAGCTAAGATTGAGTACTACCGGATCTTG
+
+GATGAGTTCTTCTAA
+|||||||||||||||
+GATGAGTTCTTCTAA
+
+
+aadA1, ID: 100.00 %, Alignment Length/Gene Length: 792/792, Coverage: 100.0, Positions in reference: 1..792, Contig name: contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear], Position: 24902..25693
+
+ATGAGGGAAGCGGTGATCGCCGAAGTATCGACTCAACTATCAGAGGTAGTTGGCGTCATC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+ATGAGGGAAGCGGTGATCGCCGAAGTATCGACTCAACTATCAGAGGTAGTTGGCGTCATC
+
+GAGCGCCATCTCGAACCGACGTTGCTGGCCGTACATTTGTACGGCTCCGCAGTGGATGGC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GAGCGCCATCTCGAACCGACGTTGCTGGCCGTACATTTGTACGGCTCCGCAGTGGATGGC
+
+GGCCTGAAGCCACACAGTGATATTGATTTGCTGGTTACGGTGACCGTAAGGCTTGATGAA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GGCCTGAAGCCACACAGTGATATTGATTTGCTGGTTACGGTGACCGTAAGGCTTGATGAA
+
+ACAACGCGGCGAGCTTTGATCAACGACCTTTTGGAAACTTCGGCTTCCCCTGGAGAGAGC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+ACAACGCGGCGAGCTTTGATCAACGACCTTTTGGAAACTTCGGCTTCCCCTGGAGAGAGC
+
+GAGATTCTCCGCGCTGTAGAAGTCACCATTGTTGTGCACGACGACATCATTCCGTGGCGT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GAGATTCTCCGCGCTGTAGAAGTCACCATTGTTGTGCACGACGACATCATTCCGTGGCGT
+
+TATCCAGCTAAGCGCGAACTGCAATTTGGAGAATGGCAGCGCAATGACATTCTTGCAGGT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TATCCAGCTAAGCGCGAACTGCAATTTGGAGAATGGCAGCGCAATGACATTCTTGCAGGT
+
+ATCTTCGAGCCAGCCACGATCGACATTGATCTGGCTATCTTGCTGACAAAAGCAAGAGAA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+ATCTTCGAGCCAGCCACGATCGACATTGATCTGGCTATCTTGCTGACAAAAGCAAGAGAA
+
+CATAGCGTTGCCTTGGTAGGTCCAGCGGCGGAGGAACTCTTTGATCCGGTTCCTGAACAG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CATAGCGTTGCCTTGGTAGGTCCAGCGGCGGAGGAACTCTTTGATCCGGTTCCTGAACAG
+
+GATCTATTTGAGGCGCTAAATGAAACCTTAACGCTATGGAACTCGCCGCCCGACTGGGCT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GATCTATTTGAGGCGCTAAATGAAACCTTAACGCTATGGAACTCGCCGCCCGACTGGGCT
+
+GGCGATGAGCGAAATGTAGTGCTTACGTTGTCCCGCATTTGGTACAGCGCAGTAACCGGC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GGCGATGAGCGAAATGTAGTGCTTACGTTGTCCCGCATTTGGTACAGCGCAGTAACCGGC
+
+AGAATCGCGCCGAAGGATGTCGCTGCCGACTGGGCAATGGAGCGCCTGCCGGCCCAGTAT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AGAATCGCGCCGAAGGATGTCGCTGCCGACTGGGCAATGGAGCGCCTGCCGGCCCAGTAT
+
+CAGCCCGTCATACTTGAAGCTAGACAGGCTTATCTTGGACAAGAAGAAGATCGCTTGGCC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CAGCCCGTCATACTTGAAGCTAGACAGGCTTATCTTGGACAAGAAGAAGATCGCTTGGCC
+
+TCGCGCGCAGATCAGTTGGAAGAATTTGTTCACTACGTGAAAGGCGAGATCACCAAGGTA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TCGCGCGCAGATCAGTTGGAAGAATTTGTTCACTACGTGAAAGGCGAGATCACCAAGGTA
+
+GTCGGCAAATAA
+||||||||||||
+GTCGGCAAATAA
+
+
+aadA2b, ID: 99.87 %, Alignment Length/Gene Length: 780/780, Coverage: 100.0, Positions in reference: 1..780, Contig name: contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear], Position: 59743..60522
+
+GTGACCATCGAAATTTCGAACCAACTATCAGAGGTGCTAAGCGTCATTGAGCGCCATCTG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GTGACCATCGAAATTTCGAACCAACTATCAGAGGTGCTAAGCGTCATTGAGCGCCATCTG
+
+GAATCAACGTTGCTGGCCGTGCATTTGTACGGCTCCGCAGTGGATGGCGGCCTGAAGCCA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GAATCAACGTTGCTGGCCGTGCATTTGTACGGCTCCGCAGTGGATGGCGGCCTGAAGCCA
+
+TACAGCGATATTGATTTGTTGGTTACTGTGGCCGTAAAGCTTGATGAAACGACGCGGCGA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TACAGCGATATTGATTTGTTGGTTACTGTGGCCGTAAAGCTTGATGAAACGACGCGGCGA
+
+GCATTGCTCAATGACCTTATGGAGGCTTCGGCTTTCCCTGGCGAGAGCGAGACGCTCCGC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GCATTGCTCAATGACCTTATGGAGGCTTCGGCTTTCCCTGGCGAGAGCGAGACGCTCCGC
+
+GCTATAGAAGTCACCCTTGTCGTGCATGACGACATCATCCCGTGGCGTTATCCGGCTAAG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GCTATAGAAGTCACCCTTGTCGTGCATGACGACATCATCCCGTGGCGTTATCCGGCTAAG
+
+CGCGAGCTGCAATTTGGAGAATGGCAGCGCAATGACATTCTTGCGGGTATCTTCGAGCCA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CGCGAGCTGCAATTTGGAGAATGGCAGCGCAATGACATTCTTGCGGGTATCTTCGAGCCA
+
+GCCATGATCGACATTGATCTAGCTATCCTGCTTACAAAAGCAAGAGAACATAGCGTTGCC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GCCATGATCGACATTGATCTAGCTATCCTGCTTACAAAAGCAAGAGAACATAGCGTTGCC
+
+TTGGTAGGTCCGGCAGCGGAGGAATTCTTTGACCCGGTTCCTGAACAGGATCTATTCGAG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TTGGTAGGTCCGGCAGCGGAGGAATTCTTTGACCCGGTTCCTGAACAGGATCTATTCGAG
+
+GCGCTGAGGGAAACCTTGAAGCTATGGAACTCGCAGCCCGACTGGGCCGGCGATGAGCGA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GCGCTGAGGGAAACCTTGAAGCTATGGAACTCGCAGCCCGACTGGGCCGGCGATGAGCGA
+
+AATGTAGTGCTTACGTTGTCCCGCATTTGGTACAGCGCAATAACCGGCAAAATCGCGCCG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AATGTAGTGCTTACGTTGTCCCGCATTTGGTACAGCGCAATAACCGGCAAAATCGCGCCG
+
+AAGGGTGTCGCTGCCGACTGGGCAATAAAACGCCTACCTGCCCAGTATCAGCCCGTCTTA
+|||| |||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AAGGATGTCGCTGCCGACTGGGCAATAAAACGCCTACCTGCCCAGTATCAGCCCGTCTTA
+
+CTTGAAGCTAAGCAAGCTTATCTGGGACAAAAAGAAGATCACTTGGCCTCACGCGCAGAT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CTTGAAGCTAAGCAAGCTTATCTGGGACAAAAAGAAGATCACTTGGCCTCACGCGCAGAT
+
+CACTTGGAAGAATTTATTCGCTTTGTGAAAGGCGAGATCATCAAGTCAGTTGGTAAATGA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CACTTGGAAGAATTTATTCGCTTTGTGAAAGGCGAGATCATCAAGTCAGTTGGTAAATGA
+
+
+aac(6')-Ib3, ID: 99.64 %, Alignment Length/Gene Length: 555/555, Coverage: 100.0, Positions in reference: 1..555, Contig name: contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear], Position: 26675..27229
+
+GTGACCAACAGCAACGATTCCGTCACACTGCGCCTCATGACTGAGCATGACCTTGCGATG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GTGACCAACAGCAACGATTCCGTCACACTGCGCCTCATGACTGAGCATGACCTTGCGATG
+
+CTCTATGAGTGGCTAAATCGATCTCATATCGTCGAGTGGTGGGGCGGAGAAGAAGCACGC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CTCTATGAGTGGCTAAATCGATCTCATATCGTCGAGTGGTGGGGCGGAGAAGAAGCACGC
+
+CCGACACTTGCTGACGTACAGGAACAGTACTTGCCAAGCGTTTTAGCGCAAGAGTCCGTC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CCGACACTTGCTGACGTACAGGAACAGTACTTGCCAAGCGTTTTAGCGCAAGAGTCCGTC
+
+ACTCCATACATTGCAATGCTGAATGGAGAGCCGATTGGGTATGCCCAGTCGTACGTTGCT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+ACTCCATACATTGCAATGCTGAATGGAGAGCCGATTGGGTATGCCCAGTCGTACGTTGCT
+
+CTTGGAAGCGGGGACGGATGGTGGGAAGAAGAAACCGATCCAGGAGTACGCGGAATAGAC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CTTGGAAGCGGGGACGGATGGTGGGAAGAAGAAACCGATCCAGGAGTACGCGGAATAGAC
+
+CAGTTACTGGCGAATGCATCACAACTGGGCAAAGGCTTGGGAACCAAGCTGGTTCGAGCT
+|||| |||||||||||||||||||||||||||||||||||||||||||||||||||||| 
+CAGTCACTGGCGAATGCATCACAACTGGGCAAAGGCTTGGGAACCAAGCTGGTTCGAGCA
+
+CTGGTTGAGTTGCTGTTCAATGATCCCGAGGTCACCAAGATCCAAACGGACCCGTCGCCG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CTGGTTGAGTTGCTGTTCAATGATCCCGAGGTCACCAAGATCCAAACGGACCCGTCGCCG
+
+AGCAACTTGCGAGCGATCCGATGCTACGAGAAAGCGGGGTTTGAGAGGCAAGGTACCGTA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AGCAACTTGCGAGCGATCCGATGCTACGAGAAAGCGGGGTTTGAGAGGCAAGGTACCGTA
+
+ACCACCCCAGATGGTCCAGCCGTGTACATGGTTCAAACACGCCAGGCATTCGAGCGAACA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+ACCACCCCAGATGGTCCAGCCGTGTACATGGTTCAAACACGCCAGGCATTCGAGCGAACA
+
+CGCAGTGATGCCTAA
+|||||||||||||||
+CGCAGTGATGCCTAA
+
+
+ant(2'')-Ia, ID: 100.00 %, Alignment Length/Gene Length: 534/534, Coverage: 100.0, Positions in reference: 1..534, Contig name: contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear], Position: 60592..61125
+
+ATGGACACAACGCAGGTCACATTGATACACAAAATTCTAGCTGCGGCAGATGAGCGAAAT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+ATGGACACAACGCAGGTCACATTGATACACAAAATTCTAGCTGCGGCAGATGAGCGAAAT
+
+CTGCCGCTCTGGATCGGTGGGGGCTGGGCGATCGATGCACGGCTAGGGCGTGTAACACGC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CTGCCGCTCTGGATCGGTGGGGGCTGGGCGATCGATGCACGGCTAGGGCGTGTAACACGC
+
+AAGCACGATGATATTGATCTGACGTTTCCCGGCGAGAGGCGCGGCGAGCTCGAGGCAATA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AAGCACGATGATATTGATCTGACGTTTCCCGGCGAGAGGCGCGGCGAGCTCGAGGCAATA
+
+GTTGAAATGCTCGGCGGGCGCGTCATGGAGGAGTTGGACTATGGATTCTTAGCGGAGATC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GTTGAAATGCTCGGCGGGCGCGTCATGGAGGAGTTGGACTATGGATTCTTAGCGGAGATC
+
+GGGGATGAGTTACTTGACTGCGAACCTGCTTGGTGGGCAGACGAAGCGTATGAAATCGCG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GGGGATGAGTTACTTGACTGCGAACCTGCTTGGTGGGCAGACGAAGCGTATGAAATCGCG
+
+GAGGCTCCGCAGGGCTCGTGCCCAGAGGCGGCTGAGGGCGTCATCGCCGGGCGGCCAGTC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GAGGCTCCGCAGGGCTCGTGCCCAGAGGCGGCTGAGGGCGTCATCGCCGGGCGGCCAGTC
+
+CGTTGTAACAGCTGGGAGGCGATCATCTGGGATTACTTTTACTATGCCGATGAAGTACCA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CGTTGTAACAGCTGGGAGGCGATCATCTGGGATTACTTTTACTATGCCGATGAAGTACCA
+
+CCAGTGGACTGGCCTACAAAGCACATAGAGTCCTACAGGCTCGCATGCACCTCACTCGGG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CCAGTGGACTGGCCTACAAAGCACATAGAGTCCTACAGGCTCGCATGCACCTCACTCGGG
+
+GCGGAAAAGGTTGAGGTCTTGCGTGCCGCTTTCAGGTCGCGATATGCGGCCTAA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GCGGAAAAGGTTGAGGTCTTGCGTGCCGCTTTCAGGTCGCGATATGCGGCCTAA
+
+
+##################### beta-lactam #####################
+blaACT-7, ID: 99.56 %, Alignment Length/Gene Length: 1146/1146, Coverage: 100.0, Positions in reference: 1..1146, Contig name: contig_1 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear], Position: 1235070..1236215
+
+ATGATGAGAAAATCCCTTTGCTGCGCCCTGCTGCTCGGCATCTCTTGCTCTGCTCTCGCC
+||||||| ||||||||||||||||||||||||||||||||||||||||||||||||||||
+ATGATGAAAAAATCCCTTTGCTGCGCCCTGCTGCTCGGCATCTCTTGCTCTGCTCTCGCC
+
+ACGCCAGTGTCAGAAAAACAGCTGGCGGAGGTGGTAGCGAATACGGTTACCCCGCTGATG
+||||||||||||||||||||||||||||||||||| ||||||||||||||||||||||||
+ACGCCAGTGTCAGAAAAACAGCTGGCGGAGGTGGTCGCGAATACGGTTACCCCGCTGATG
+
+AAAGCCCAGTCTGTTCCAGGCATGGCGGTGGCCGTTATTTATCAGGGAAAACCGCACTAT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AAAGCCCAGTCTGTTCCAGGCATGGCGGTGGCCGTTATTTATCAGGGAAAACCGCACTAT
+
+TACACGTTTGGCAAGGCCGATATCGCGGCGAATAAACCCGTTACGCCTCAGACCCTGTTC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TACACGTTTGGCAAGGCCGATATCGCGGCGAATAAACCCGTTACGCCTCAGACCCTGTTC
+
+GAGCTGGGTTCTATAAGTAAAACCTTCACCGGCGTTTTAGGTGGGGATGCCATTGCTCGC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GAGCTGGGTTCTATAAGTAAAACCTTCACCGGCGTTTTAGGTGGGGATGCCATTGCTCGC
+
+GGTGAAATTTCGCTGGACGATCCGGTGACCAGATACTGGCCACAGCTGACGGGCAAGCAG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GGTGAAATTTCGCTGGACGATCCGGTGACCAGATACTGGCCACAGCTGACGGGCAAGCAG
+
+TGGCAGGGTATTCGTATGCTGGATCTCGCCACCTACACCGCTGGCGGCCTGCCGCTACAG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TGGCAGGGTATTCGTATGCTGGATCTCGCCACCTACACCGCTGGCGGCCTGCCGCTACAG
+
+GTACCGGATGAGGTCACGGATAACGCCTCCCTGCTGCGCTTTTATCAAAACTGGCAGCCG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GTACCGGATGAGGTCACGGATAACGCCTCCCTGCTGCGCTTTTATCAAAACTGGCAGCCG
+
+CAGTGGAAGCCTGGCACAACGCGTCTTTACGCCAACGCCAGCATCGGTCTTTTTGGTGCG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CAGTGGAAGCCTGGCACAACGCGTCTTTACGCCAACGCCAGCATCGGTCTTTTTGGTGCG
+
+CTGGCGGTCAAACCTTCTGGCATGCCCTATGAGCAGGCCATGACGACGCGGGTCCTTAAG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CTGGCGGTCAAACCTTCTGGCATGCCCTATGAGCAGGCCATGACGACGCGGGTCCTTAAG
+
+CCGCTCAAGCTGGACCATACCTGGATTAACGTGCCGAAAGCGGAAGAGGCACATTACGCC
+|||||||||||||||||||||||||||||||||||||||||||||||||| |||||||||
+CCGCTCAAGCTGGACCATACCTGGATTAACGTGCCGAAAGCGGAAGAGGCGCATTACGCC
+
+TGGGGCTATCGTGACGGTAAAGCGGTGCGCGTTTCGCCGGGTATGCTGGATGCACAAGCC
+|||||||||||||| |||||||||||||| ||||||||||||||||||||||||||||||
+TGGGGCTATCGTGATGGTAAAGCGGTGCGTGTTTCGCCGGGTATGCTGGATGCACAAGCC
+
+TATGGCGTGAAAACCAACGTGCAGGATATGGCGAACTGGGTCATGGCAAACATGGCGCCG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TATGGCGTGAAAACCAACGTGCAGGATATGGCGAACTGGGTCATGGCAAACATGGCGCCG
+
+GAGAACGTTGCTGATGCCTCACTTAAGCAGGGCATCGCGCTGGCGCAGTCGCGCTACTGG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GAGAACGTTGCTGATGCCTCACTTAAGCAGGGCATCGCGCTGGCGCAGTCGCGCTACTGG
+
+CGTATCGGGTCAATGTATCAGGGTCTGGGCTGGGAGATGCTCAACTGGCCCGTGGAGGCC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CGTATCGGGTCAATGTATCAGGGTCTGGGCTGGGAGATGCTCAACTGGCCCGTGGAGGCC
+
+AACACGGTGGTCGAGGGCAGCGACAGTAAGGTAGCGCTGGCGCCGTTGCCCGTGGCAGAA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AACACGGTGGTCGAGGGCAGCGACAGTAAGGTAGCGCTGGCGCCGTTGCCCGTGGCAGAA
+
+GTGAATCCACCGGCTCCCCCGGTCAAAGCGTCCTGGGTCCATAAAACGGGCTCTACTGGC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GTGAATCCACCGGCTCCCCCGGTCAAAGCGTCCTGGGTCCATAAAACGGGCTCTACTGGC
+
+GGGTTTGGCAGCTACGTGGCCTTTATTCCTGAAAAGCAGATCGGTATTGTGATGCTCGCG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GGGTTTGGCAGCTACGTGGCCTTTATTCCTGAAAAGCAGATCGGTATTGTGATGCTCGCG
+
+AATACAAGCTATCCGAACCCGGCACGCGTTGAGGCGGCATACCATATCCTCGAGGCGCTA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AATACAAGCTATCCGAACCCGGCACGCGTTGAGGCGGCATACCATATCCTCGAGGCGCTA
+
+CAGTAA
+||||||
+CAGTAA
+
+
+blaCTX-M-9, ID: 100.00 %, Alignment Length/Gene Length: 876/876, Coverage: 100.0, Positions in reference: 1..876, Contig name: contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear], Position: 19720..20595
+
+ATGGTGACAAAGAGAGTGCAACGGATGATGTTCGCGGCGGCGGCGTGCATTCCGCTGCTG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+ATGGTGACAAAGAGAGTGCAACGGATGATGTTCGCGGCGGCGGCGTGCATTCCGCTGCTG
+
+CTGGGCAGCGCGCCGCTTTATGCGCAGACGAGTGCGGTGCAGCAAAAGCTGGCGGCGCTG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CTGGGCAGCGCGCCGCTTTATGCGCAGACGAGTGCGGTGCAGCAAAAGCTGGCGGCGCTG
+
+GAGAAAAGCAGCGGAGGGCGGCTGGGCGTCGCGCTCATCGATACCGCAGATAATACGCAG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GAGAAAAGCAGCGGAGGGCGGCTGGGCGTCGCGCTCATCGATACCGCAGATAATACGCAG
+
+GTGCTTTATCGCGGTGATGAACGCTTTCCAATGTGCAGTACCAGTAAAGTTATGGCGGCC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GTGCTTTATCGCGGTGATGAACGCTTTCCAATGTGCAGTACCAGTAAAGTTATGGCGGCC
+
+GCGGCGGTGCTTAAGCAGAGTGAAACGCAAAAGCAGCTGCTTAATCAGCCTGTCGAGATC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GCGGCGGTGCTTAAGCAGAGTGAAACGCAAAAGCAGCTGCTTAATCAGCCTGTCGAGATC
+
+AAGCCTGCCGATCTGGTTAACTACAATCCGATTGCCGAAAAACACGTCAACGGCACAATG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AAGCCTGCCGATCTGGTTAACTACAATCCGATTGCCGAAAAACACGTCAACGGCACAATG
+
+ACGCTGGCAGAGCTGAGCGCGGCCGCGTTGCAGTACAGCGACAATACCGCCATGAACAAA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+ACGCTGGCAGAGCTGAGCGCGGCCGCGTTGCAGTACAGCGACAATACCGCCATGAACAAA
+
+TTGATTGCCCAGCTCGGTGGCCCGGGAGGCGTGACGGCTTTTGCCCGCGCGATCGGCGAT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TTGATTGCCCAGCTCGGTGGCCCGGGAGGCGTGACGGCTTTTGCCCGCGCGATCGGCGAT
+
+GAGACGTTTCGTCTGGATCGCACTGAACCTACGCTGAATACCGCCATTCCCGGCGACCCG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GAGACGTTTCGTCTGGATCGCACTGAACCTACGCTGAATACCGCCATTCCCGGCGACCCG
+
+AGAGACACCACCACGCCGCGGGCGATGGCACAGACGTTGCGTCAGCTTACGCTGGGTCAT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AGAGACACCACCACGCCGCGGGCGATGGCACAGACGTTGCGTCAGCTTACGCTGGGTCAT
+
+GCGCTGGGCGAAACCCAGCGGGCGCAGTTGGTGACGTGGCTCAAAGGCAATACGACCGGC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GCGCTGGGCGAAACCCAGCGGGCGCAGTTGGTGACGTGGCTCAAAGGCAATACGACCGGC
+
+GCAGCCAGCATTCGGGCCGGCTTACCGACGTCGTGGACTGCAGGTGATAAGACCGGCAGC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GCAGCCAGCATTCGGGCCGGCTTACCGACGTCGTGGACTGCAGGTGATAAGACCGGCAGC
+
+GGCGACTACGGCACCACCAATGATATTGCGGTGATCTGGCCGCAGGGTCGTGCGCCGCTG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GGCGACTACGGCACCACCAATGATATTGCGGTGATCTGGCCGCAGGGTCGTGCGCCGCTG
+
+GTTCTGGTGACCTATTTTACCCAGCCGCAACAGAACGCAGAGAGCCGCCGCGATGTGCTG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GTTCTGGTGACCTATTTTACCCAGCCGCAACAGAACGCAGAGAGCCGCCGCGATGTGCTG
+
+GCTTCAGCGGCGAGAATCATCGCCGAAGGGCTGTAA
+||||||||||||||||||||||||||||||||||||
+GCTTCAGCGGCGAGAATCATCGCCGAAGGGCTGTAA
+
+
+blaSHV-12, ID: 100.00 %, Alignment Length/Gene Length: 861/861, Coverage: 100.0, Positions in reference: 1..861, Contig name: contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear], Position: 32518..33378
+
+ATGCGTTATATTCGCCTGTGTATTATCTCCCTGTTAGCCACCCTGCCGCTGGCGGTACAC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+ATGCGTTATATTCGCCTGTGTATTATCTCCCTGTTAGCCACCCTGCCGCTGGCGGTACAC
+
+GCCAGCCCGCAGCCGCTTGAGCAAATTAAACAAAGCGAAAGCCAGCTGTCGGGCCGCGTA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GCCAGCCCGCAGCCGCTTGAGCAAATTAAACAAAGCGAAAGCCAGCTGTCGGGCCGCGTA
+
+GGCATGATAGAAATGGATCTGGCCAGCGGCCGCACGCTGACCGCCTGGCGCGCCGATGAA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GGCATGATAGAAATGGATCTGGCCAGCGGCCGCACGCTGACCGCCTGGCGCGCCGATGAA
+
+CGCTTTCCCATGATGAGCACCTTTAAAGTAGTGCTCTGCGGCGCAGTGCTGGCGCGGGTG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CGCTTTCCCATGATGAGCACCTTTAAAGTAGTGCTCTGCGGCGCAGTGCTGGCGCGGGTG
+
+GATGCCGGTGACGAACAGCTGGAGCGAAAGATCCACTATCGCCAGCAGGATCTGGTGGAC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GATGCCGGTGACGAACAGCTGGAGCGAAAGATCCACTATCGCCAGCAGGATCTGGTGGAC
+
+TACTCGCCGGTCAGCGAAAAACACCTTGCCGACGGCATGACGGTCGGCGAACTCTGCGCC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TACTCGCCGGTCAGCGAAAAACACCTTGCCGACGGCATGACGGTCGGCGAACTCTGCGCC
+
+GCCGCCATTACCATGAGCGATAACAGCGCCGCCAATCTGCTGCTGGCCACCGTCGGCGGC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GCCGCCATTACCATGAGCGATAACAGCGCCGCCAATCTGCTGCTGGCCACCGTCGGCGGC
+
+CCCGCAGGATTGACTGCCTTTTTGCGCCAGATCGGCGACAACGTCACCCGCCTTGACCGC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CCCGCAGGATTGACTGCCTTTTTGCGCCAGATCGGCGACAACGTCACCCGCCTTGACCGC
+
+TGGGAAACGGAACTGAATGAGGCGCTTCCCGGCGACGCCCGCGACACCACTACCCCGGCC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TGGGAAACGGAACTGAATGAGGCGCTTCCCGGCGACGCCCGCGACACCACTACCCCGGCC
+
+AGCATGGCCGCGACCCTGCGCAAGCTGCTGACCAGCCAGCGTCTGAGCGCCCGTTCGCAA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AGCATGGCCGCGACCCTGCGCAAGCTGCTGACCAGCCAGCGTCTGAGCGCCCGTTCGCAA
+
+CGGCAGCTGCTGCAGTGGATGGTGGACGATCGGGTCGCCGGACCGTTGATCCGCTCCGTG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CGGCAGCTGCTGCAGTGGATGGTGGACGATCGGGTCGCCGGACCGTTGATCCGCTCCGTG
+
+CTGCCGGCGGGCTGGTTTATCGCCGATAAGACCGGAGCTAGCAAGCGGGGTGCGCGCGGG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CTGCCGGCGGGCTGGTTTATCGCCGATAAGACCGGAGCTAGCAAGCGGGGTGCGCGCGGG
+
+ATTGTCGCCCTGCTTGGCCCGAATAACAAAGCAGAGCGCATTGTGGTGATTTATCTGCGG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+ATTGTCGCCCTGCTTGGCCCGAATAACAAAGCAGAGCGCATTGTGGTGATTTATCTGCGG
+
+GATACGCCGGCGAGCATGGCCGAGCGAAATCAGCAAATCGCCGGGATCGGCGCGGCGCTG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GATACGCCGGCGAGCATGGCCGAGCGAAATCAGCAAATCGCCGGGATCGGCGCGGCGCTG
+
+ATCGAGCACTGGCAACGCTAA
+|||||||||||||||||||||
+ATCGAGCACTGGCAACGCTAA
+
+
+blaVIM-1, ID: 100.00 %, Alignment Length/Gene Length: 801/801, Coverage: 100.0, Positions in reference: 1..801, Contig name: contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear], Position: 27337..28137
+
+ATGTTAAAAGTTATTAGTAGTTTATTGGTCTACATGACCGCGTCTGTCATGGCTGTCGCA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+ATGTTAAAAGTTATTAGTAGTTTATTGGTCTACATGACCGCGTCTGTCATGGCTGTCGCA
+
+AGTCCGTTAGCCCATTCCGGGGAGCCGAGTGGTGAGTATCCGACAGTCAACGAAATTCCG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AGTCCGTTAGCCCATTCCGGGGAGCCGAGTGGTGAGTATCCGACAGTCAACGAAATTCCG
+
+GTCGGAGAGGTCCGACTTTACCAGATTGCCGATGGTGTTTGGTCGCATATCGCAACGCAG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GTCGGAGAGGTCCGACTTTACCAGATTGCCGATGGTGTTTGGTCGCATATCGCAACGCAG
+
+TCGTTTGATGGCGCGGTCTACCCGTCCAATGGTCTCATTGTCCGTGATGGTGATGAGTTG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TCGTTTGATGGCGCGGTCTACCCGTCCAATGGTCTCATTGTCCGTGATGGTGATGAGTTG
+
+CTTTTGATTGATACAGCGTGGGGTGCGAAAAACACAGCGGCACTTCTCGCGGAGATTGAA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CTTTTGATTGATACAGCGTGGGGTGCGAAAAACACAGCGGCACTTCTCGCGGAGATTGAA
+
+AAGCAAATTGGACTTCCCGTAACGCGTGCAGTCTCCACGCACTTTCATGACGACCGCGTC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AAGCAAATTGGACTTCCCGTAACGCGTGCAGTCTCCACGCACTTTCATGACGACCGCGTC
+
+GGCGGCGTTGATGTCCTTCGGGCGGCTGGGGTGGCAACGTACGCATCACCGTCGACACGC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GGCGGCGTTGATGTCCTTCGGGCGGCTGGGGTGGCAACGTACGCATCACCGTCGACACGC
+
+CGGCTAGCCGAGGCAGAGGGGAACGAGATTCCCACGCATTCTCTAGAAGGACTCTCATCG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CGGCTAGCCGAGGCAGAGGGGAACGAGATTCCCACGCATTCTCTAGAAGGACTCTCATCG
+
+AGCGGGGACGCAGTGCGCTTCGGTCCAGTAGAGCTCTTCTATCCTGGTGCTGCGCATTCG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AGCGGGGACGCAGTGCGCTTCGGTCCAGTAGAGCTCTTCTATCCTGGTGCTGCGCATTCG
+
+ACCGACAATCTGGTTGTATACGTCCCGTCAGCGAACGTGCTATACGGTGGTTGTGCCGTT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+ACCGACAATCTGGTTGTATACGTCCCGTCAGCGAACGTGCTATACGGTGGTTGTGCCGTT
+
+CATGAGTTGTCAAGCACGTCTGCGGGGAACGTGGCCGATGCCGATCTGGCTGAATGGCCC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CATGAGTTGTCAAGCACGTCTGCGGGGAACGTGGCCGATGCCGATCTGGCTGAATGGCCC
+
+ACCTCCGTTGAGCGGATTCAAAAACACTACCCGGAAGCAGAGGTCGTCATTCCCGGGCAC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+ACCTCCGTTGAGCGGATTCAAAAACACTACCCGGAAGCAGAGGTCGTCATTCCCGGGCAC
+
+GGTCTACCGGGCGGTCTAGACTTGCTCCAGCACACAGCGAACGTTGTCAAAGCACACAAA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GGTCTACCGGGCGGTCTAGACTTGCTCCAGCACACAGCGAACGTTGTCAAAGCACACAAA
+
+AATCGCTCAGTCGCCGAGTAG
+|||||||||||||||||||||
+AATCGCTCAGTCGCCGAGTAG
+
+
+##################### colistin #####################
+mcr-9.2, ID: 100.00 %, Alignment Length/Gene Length: 1623/1623, Coverage: 100.0, Positions in reference: 1..1623, Contig name: contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear], Position: 13324..14946
+
+ATGCCTGTACTTTTCAGGGTGAAAGTTATTCCGCTGGTTTTACTTCTGGCAATGATCTTT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+ATGCCTGTACTTTTCAGGGTGAAAGTTATTCCGCTGGTTTTACTTCTGGCAATGATCTTT
+
+GCGTTTTTACTTAACTGGCCAATATTGCTGCATTTTTACGAGATTTTGTCGCATTTAGAG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GCGTTTTTACTTAACTGGCCAATATTGCTGCATTTTTACGAGATTTTGTCGCATTTAGAG
+
+CATGTCAAAATTGGTTTTGTCATTTCTATTCCCTTTGTTCTGGTTGCGGCGCTTAACGTT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CATGTCAAAATTGGTTTTGTCATTTCTATTCCCTTTGTTCTGGTTGCGGCGCTTAACGTT
+
+GTTTTTATGCCTTTCTCAGTTCGTTTTCTGCTGAAACCTTTCTTTGCTTTACTGTTTATC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GTTTTTATGCCTTTCTCAGTTCGTTTTCTGCTGAAACCTTTCTTTGCTTTACTGTTTATC
+
+ACTGGCTCACTGGTCAGTTATTCGACACTAAAATATAAAGTAATGTTTGATCAAACGATG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+ACTGGCTCACTGGTCAGTTATTCGACACTAAAATATAAAGTAATGTTTGATCAAACGATG
+
+ATTCAAAACATTATTGAAACTAACCCCCAGGAAGCGCATTCCTATCTTAATGGCTCAATT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+ATTCAAAACATTATTGAAACTAACCCCCAGGAAGCGCATTCCTATCTTAATGGCTCAATT
+
+ATTATATGGTTCGTCTTTACCGGTATCCTTCCTGCCATCCTCCTTTTTTCAATAAAAATT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+ATTATATGGTTCGTCTTTACCGGTATCCTTCCTGCCATCCTCCTTTTTTCAATAAAAATT
+
+CAATATCCTGAAAAATGGTATAAAGGCATTGCTTACCGTTTGCTCTCCGTGCTGGCATCG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CAATATCCTGAAAAATGGTATAAAGGCATTGCTTACCGTTTGCTCTCCGTGCTGGCATCG
+
+TTGAGTTTGATTGCAGGTGTTGCCGCACTTTATTATCAGGATTATGCCTCTGTCGGCCGC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TTGAGTTTGATTGCAGGTGTTGCCGCACTTTATTATCAGGATTATGCCTCTGTCGGCCGC
+
+AATAACTCGACATTGAATAAAGAGATCATCCCGGCGAACTACGCTTACAGCACTTTCCAG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AATAACTCGACATTGAATAAAGAGATCATCCCGGCGAACTACGCTTACAGCACTTTCCAG
+
+TATGTTAAGGATACGTACTTTACGACTAAAGTGCCTTTCCAGACGCTGGGGAATGATGCT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TATGTTAAGGATACGTACTTTACGACTAAAGTGCCTTTCCAGACGCTGGGGAATGATGCT
+
+AAACGCGTCGTCGCTCACGAAAAACCCACGCTGATGTTCCTGGTGATTGGCGAAACGGCA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AAACGCGTCGTCGCTCACGAAAAACCCACGCTGATGTTCCTGGTGATTGGCGAAACGGCA
+
+CGCAGCCAGAATTTCTCGATGAACGGTTATTCGCGTGATACCAATGCCTTTACCAGCAAA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CGCAGCCAGAATTTCTCGATGAACGGTTATTCGCGTGATACCAATGCCTTTACCAGCAAA
+
+TCCGGCGGCGTTATTTCGTTTAAAAATATGCATTCCTGCGGTACCGCTACCGCAATATCC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TCCGGCGGCGTTATTTCGTTTAAAAATATGCATTCCTGCGGTACCGCTACCGCAATATCC
+
+GTTCCGTGCATGTTCTCGAATATGAATCGCACCGAGTACGACAGTAAAAAAGCATCTAAC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GTTCCGTGCATGTTCTCGAATATGAATCGCACCGAGTACGACAGTAAAAAAGCATCTAAC
+
+AGTGAAAATTTCCTCGACATCGTGCAGAAAACCGGTGTCTCGCTGTTATGGAAAGAGAAC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AGTGAAAATTTCCTCGACATCGTGCAGAAAACCGGTGTCTCGCTGTTATGGAAAGAGAAC
+
+GATGGCGGTTGTAAAGGCGTATGTAGCCGCATCCCGACTGTCGAAATTAAGCCTAGTGAT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GATGGCGGTTGTAAAGGCGTATGTAGCCGCATCCCGACTGTCGAAATTAAGCCTAGTGAT
+
+AACCCGAAACTGTGCGATGGCAAAACGTGCCATGACGAGGTGATGCTGGAAAACCTTGAT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AACCCGAAACTGTGCGATGGCAAAACGTGCCATGACGAGGTGATGCTGGAAAACCTTGAT
+
+GATGAAATCGCCAAAATGCCAGGTGATAAGCTTGTCGCCTTCCATATCATTGGCAGCCAT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GATGAAATCGCCAAAATGCCAGGTGATAAGCTTGTCGCCTTCCATATCATTGGCAGCCAT
+
+GGACCGACTTATTACCTGCGTTATCCGGCTGAGCATCGCCACTTCATGCCCGAATGTGCA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GGACCGACTTATTACCTGCGTTATCCGGCTGAGCATCGCCACTTCATGCCCGAATGTGCA
+
+CGTAGCGATATCGAAAACTGTACTCAGGAACAATTGGTCAACACCTACGACAACACCCTT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CGTAGCGATATCGAAAACTGTACTCAGGAACAATTGGTCAACACCTACGACAACACCCTT
+
+CGTTATACAGACTATGTATTAGCTGAGATGATTGAAAAGCTAAAAAATTACAGCGATCAG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CGTTATACAGACTATGTATTAGCTGAGATGATTGAAAAGCTAAAAAATTACAGCGATCAG
+
+TACAACACCGTGCTGCTTTATGTGTCCGATCATGGTGAATCATTGGGCGAAAGCGGGCTA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TACAACACCGTGCTGCTTTATGTGTCCGATCATGGTGAATCATTGGGCGAAAGCGGGCTA
+
+TATCTGCACGGCACGCCGTACAAACTGGCACCGGATCAGCAGACGCATATTCCGATGCAG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TATCTGCACGGCACGCCGTACAAACTGGCACCGGATCAGCAGACGCATATTCCGATGCAG
+
+GTCTGGATGTCACCGGGCTTTATCGCCGGGAAACACATCAACATGTCTTGCCTTGAAAAT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GTCTGGATGTCACCGGGCTTTATCGCCGGGAAACACATCAACATGTCTTGCCTTGAAAAT
+
+AATGCGGCGAAAAAATCATATTCCCACGACAACCTGTTCTCATCGATTTTGGGGCTGTGG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AATGCGGCGAAAAAATCATATTCCCACGACAACCTGTTCTCATCGATTTTGGGGCTGTGG
+
+GACGTAAGCACCAGCGTCTATAATCCTGACCGCGATTTGTTCCGCGAATGCCGTGGCTGG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GACGTAAGCACCAGCGTCTATAATCCTGACCGCGATTTGTTCCGCGAATGCCGTGGCTGG
+
+TAA
+|||
+TAA
+
+
+##################### fosfomycin #####################
+fosA, ID: 96.24 %, Alignment Length/Gene Length: 426/426, Coverage: 100.0, Positions in reference: 1..426, Contig name: contig_1 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear], Position: 1067052..1067477
+
+ATGCTGCAATCCCTCAACCACCTGACCCTCGCGGTCAGCGACCTGCAAAAAAGCGTCACG
+||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||| 
+ATGCTGCAATCACTCAACCACCTGACCCTCGCGGTCAGCGACCTGCAAAAAAGCGTCACC
+
+TTCTGGCACGAGCTGCTGGGGCTAGCGCTGTACGCCCGCTGGAATACCGGGGCCTATCTC
+||||||||||||||||||||||| |||||| |||||||||||||||||||||||||||||
+TTCTGGCACGAGCTGCTGGGGCTTGCGCTGCACGCCCGCTGGAATACCGGGGCCTATCTC
+
+ACCTGCGGCGATCTCTGGGTCTGCCTGTCGTACGACGAGGCGCGCCAGTACGTGCCGCCG
+||||||||||| || |||||||||||||||||||||||||||||||||||||||||||||
+ACCTGCGGCGACCTGTGGGTCTGCCTGTCGTACGACGAGGCGCGCCAGTACGTGCCGCCG
+
+CAGGAGAGCGACTACACCCACTACGCGTTTACCGTGGCGGAGGAGGATTTTGAACCGTTC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CAGGAGAGCGACTACACCCACTACGCGTTTACCGTGGCGGAGGAGGATTTTGAACCGTTC
+
+TCGCAAAGGCTTGAGCAGGCGGGCGTCACCGTCTGGAAGCAGAACAAAAGCGAGGGGGCG
+|||||||| || |||||||||||||||||||||||||||||||||||||||||||| || 
+TCGCAAAGACTGGAGCAGGCGGGCGTCACCGTCTGGAAGCAGAACAAAAGCGAGGGAGCA
+
+TCGTTCTATTTTCTCGACCCGGACGGGCACAAGCTGGAGCTGCACGTGGGCAGCCTCGCC
+|||||||||||||||||||| |||||||| ||||| || || || |||||||||||||||
+TCGTTCTATTTTCTCGACCCTGACGGGCATAAGCTTGAACTTCAAGTGGGCAGCCTCGCC
+
+GCGCGGCTGGCGGCGTGTCGCGAGAAGCCCTACGCGGGCATGGTGTTTACCTCAGACGAG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GCGCGGCTGGCGGCGTGTCGCGAGAAGCCCTACGCGGGCATGGTGTTTACCTCAGACGAG
+
+GCTTGA
+||||||
+GCTTGA
+
+
+##################### phenicol #####################
+catB2, ID: 100.00 %, Alignment Length/Gene Length: 633/633, Coverage: 100.0, Positions in reference: 1..633, Contig name: contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear], Position: 24217..24849
+
+ATGACGAATTATTTTGAGAGTCCCTTCAAAGGGAAGCTTCTGACTGAGCAGGTGAAGAAT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+ATGACGAATTATTTTGAGAGTCCCTTCAAAGGGAAGCTTCTGACTGAGCAGGTGAAGAAT
+
+CCGAACATCAAGGTAGGGCGGTATAGCTACTATTCCGGCTATTACCATGGGCACTCGTTT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CCGAACATCAAGGTAGGGCGGTATAGCTACTATTCCGGCTATTACCATGGGCACTCGTTT
+
+GATGATTGTGCTCGCTACCTTCTACCAGACCGTGATGACGTTGATCAGCTGATTATCGGC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GATGATTGTGCTCGCTACCTTCTACCAGACCGTGATGACGTTGATCAGCTGATTATCGGC
+
+AGCTTCTGCTCCATCGGATCAGGCGCAGCTTTTATTATGGCTGGGAATCAAGGCCACCGA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AGCTTCTGCTCCATCGGATCAGGCGCAGCTTTTATTATGGCTGGGAATCAAGGCCACCGA
+
+TATGATTGGGTCTCTTCTTTCCCTTTCTTCTACATGAACGAGGAGCCCGCGTTTGCAAAA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TATGATTGGGTCTCTTCTTTCCCTTTCTTCTACATGAACGAGGAGCCCGCGTTTGCAAAA
+
+TCAGTCGATGCATTCCAGCGGGCTGGCGACACAGTTATAGGAAGTGATGTGTGGATCGGT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TCAGTCGATGCATTCCAGCGGGCTGGCGACACAGTTATAGGAAGTGATGTGTGGATCGGT
+
+TCGGAGGCCATGATCATGCCCGGGATCAAGATCGGGCATGGAGCGGTGATAGGTAGCCGC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TCGGAGGCCATGATCATGCCCGGGATCAAGATCGGGCATGGAGCGGTGATAGGTAGCCGC
+
+GCTTTGGTTGCCAAAGACGTGGAACCCTACACCATAGTGGGGGGAAACCCTGCAAAGTCG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GCTTTGGTTGCCAAAGACGTGGAACCCTACACCATAGTGGGGGGAAACCCTGCAAAGTCG
+
+ATTAGGAAGCGCTTTTCTGAAGAAGAAATTTCTATGCTTTTAGATATGGCTTGGTGGGAT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+ATTAGGAAGCGCTTTTCTGAAGAAGAAATTTCTATGCTTTTAGATATGGCTTGGTGGGAT
+
+TGGCCGCTGGAACAAATCAAGGAAGCAATGCCTTTTCTTTGTTCGTCTGGCATTGCCAGC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TGGCCGCTGGAACAAATCAAGGAAGCAATGCCTTTTCTTTGTTCGTCTGGCATTGCCAGC
+
+CTGTATCGTCGCTGGCAAGGCACAAGCGCCTAA
+|||||||||||||||||||||||||||||||||
+CTGTATCGTCGCTGGCAAGGCACAAGCGCCTAA
+
+
+##################### quinolone #####################
+OqxB, ID: 88.53 %, Alignment Length/Gene Length: 3120/3153, Coverage: 98.95337773549001, Positions in reference: 1..3120, Contig name: contig_1 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear], Position: 3190952..3194071
+
+ATGGACTTTTCCCGCTTTTTTATCGACAGGCCGATTTTCGCCGCGGTGCTGTCGATTTTA
+|||||||||||||| ||||| ||||||||||||||||| ||||| || ||||||||| | 
+ATGGACTTTTCCCGTTTTTTCATCGACAGGCCGATTTTTGCCGCCGTACTGTCGATTCTG
+
+ATTTTTATCACCGGGTTAATCGCTATCCCACTGCTGCCGGTGAGCGAATATCCGGATGTC
+||||||||||| || |||||||| ||||| |||||||||||||||||||| || || |||
+ATTTTTATCACAGGATTAATCGCCATCCCGCTGCTGCCGGTGAGCGAATACCCTGACGTC
+
+GTCCCGCCGAGCGTCCAGGTGCGCGCGGAGTATCCCGGCGCCAACCCGAAAGTGATTGCC
+|| ||||| ||||| ||||||||||| ||||| || ||||||||||||||||||||||||
+GTGCCGCCAAGCGTGCAGGTGCGCGCCGAGTACCCGGGCGCCAACCCGAAAGTGATTGCC
+
+GAGACCGTGGCGACGCCGCTGGAGGAAGCGATCAACGGCGTTGAAAACATGATGTACATG
+||||||||||| ||||||||||| || ||||||||||||||||| |||||||||||||||
+GAGACCGTGGCAACGCCGCTGGAAGAGGCGATCAACGGCGTTGAGAACATGATGTACATG
+
+AAATCGGTCGCCGGCTCCGACGGCGTGCTGGTCACCACCGTCACCTTCCGCCCGGGTACC
+||||| ||||| |||||||||||||||||||| || |||||||||||||| |||||||||
+AAATCCGTCGCGGGCTCCGACGGCGTGCTGGTGACTACCGTCACCTTCCGTCCGGGTACC
+
+GACCCGGATCAGGCGCAGGTTCAGGTGCAGAACCGCGTCGCGCAGGCCGAAGCGCGTCTG
+||||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||
+GACCCGGATCAGGCGCAGGTTCAGGTGCAAAACCGCGTCGCGCAGGCCGAAGCGCGTCTG
+
+CCGGAGGATGTACGCCGTCTGGGGATCACCACCCAGAAGCAGTCTCCGACGCTGACCCTG
+||||| || || || |||||||| ||||| || ||||| ||||| || |||||||| |||
+CCGGAAGACGTGCGGCGTCTGGGCATCACGACTCAGAAACAGTCGCCAACGCTGACGCTG
+
+GTGGTGCATCTGTTCTCCCCCGGCGGGAAGTACGACTCGCTGTATATGCGCAACTACGCC
+|||||||||||||| || || ||||| |||||||| || ||||||||||| |||||||||
+GTGGTGCATCTGTTTTCGCCTGGCGGTAAGTACGATTCACTGTATATGCGTAACTACGCC
+
+ACGCTGAAAGTGAAGGATGAGCTGGCGCGCCTGCCCGGCGTCGGCCAGATCCAGATTTTT
+|||||||| |||||||| ||||||||||| ||||||||||| || ||||| |||||||| 
+ACGCTGAAGGTGAAGGACGAGCTGGCGCGTCTGCCCGGCGTGGGGCAGATTCAGATTTTC
+
+GGCTCCGGTGAATATGCGATGCGCGTCTGGCTGGATCCCAATAAGGTCGCTGCCCGCGGT
+||||| |||||||| |||||||||||||||||||| || || |||||||| |||||||| 
+GGCTCGGGTGAATACGCGATGCGCGTCTGGCTGGACCCGAACAAGGTCGCGGCCCGCGGG
+
+CTGACGGCCTCGGATGTGGTGACGGCGATGCAGGAGCAAAACGTCCAGGTGTCTGCCGGA
+||||| || ||||| ||||| ||||||||||||||||| ||||| |||||||| ||||| 
+CTGACCGCTTCGGACGTGGTCACGGCGATGCAGGAGCAGAACGTGCAGGTGTCCGCCGGG
+
+CAGCTTGGCGCCGAGCCGCTGCCGCAGGAGAGCGATTTCCTGATCTCCATTAACGCCCAG
+||||||||||||||||| |||||| | |||||||||||||||||||||||||||||||||
+CAGCTTGGCGCCGAGCCACTGCCGAAAGAGAGCGATTTCCTGATCTCCATTAACGCCCAG
+
+GGCCGTCTGCATACCGAAGAAGAGTTTGGCAATATCATTCTGAAAACGGCGCAGGATGGC
+||||| |||||||||||||| ||||| ||||| ||  | ||||||||  |||||||||| 
+GGCCGCCTGCATACCGAAGACGAGTTCGGCAACATTGTCCTGAAAACCACGCAGGATGGT
+
+TCGCTGGTCCGCCTGCGCGACGTGGCGCGCATCGAGATGGGTTCCGGTAGCTATGCGCTG
+ || | ||||| |||||||||||||||||  |||||||||| ||||| ||||| ||||||
+ACGGTCGTCCGACTGCGCGACGTGGCGCGTGTCGAGATGGGGTCCGGCAGCTACGCGCTG
+
+CGCTCCCAGCTCAACAATAAGGATGCGGTCGGGATCGGTATCTTCCAGTCACCCGGCGCT
+||||||||| | |||||||| || ||||||||||| |||||||||||||| || || || 
+CGCTCCCAGTTGAACAATAAAGACGCGGTCGGGATTGGTATCTTCCAGTCGCCGGGGGCA
+
+AACGCCATCGATCTGTCGAACGCGGTACGCGCCAAAATGGCCGAGCTGGCCACCCGCTTC
+||||||||||||||||| |||||||||||||||||||||| ||| ||| |||| || |||
+AACGCCATCGATCTGTCTAACGCGGTACGCGCCAAAATGGACGAACTGTCCACACGATTC
+
+CCGGAAGATATGCAATGGGCGGCGCCGTACGACCCGACGGTTTTCGTCCGCGACTCCATC
+||||| |||||| ||||||||||||| |||||||||||||| || || |||||||| |||
+CCGGACGATATGAAATGGGCGGCGCCTTACGACCCGACGGTGTTTGTACGCGACTCGATC
+
+CGCGCGGTGGTGCAGACGCTGCTGGAGGCGGTAGTGCTGGTGGTGCTGGTAGTGATCCTG
+||||| |||||||| ||||||||||| ||||| |||||||| |||||||| |||||||||
+CGCGCTGTGGTGCAAACGCTGCTGGAAGCGGTGGTGCTGGTCGTGCTGGTGGTGATCCTG
+
+TTCCTGCAGACCTGGCGCGCGTCGATTATCCCGTTGATCGCTGTGCCGGTATCGGTGGTG
+|||||||| ||||||||||||||||| |||||| |||| || |||||||||||||| |||
+TTCCTGCAAACCTGGCGCGCGTCGATAATCCCGCTGATTGCGGTGCCGGTATCGGTAGTG
+
+GGTACCTTCAGCATTCTCTATCTGCTGGGCTTCTCGCTGAATACCCTGAGCCTGTTCGGG
+|| || ||||| |||||||| ||||||||||| |||||||||||||||||||||||||||
+GGCACGTTCAGTATTCTCTACCTGCTGGGCTTTTCGCTGAATACCCTGAGCCTGTTCGGG
+
+CTGGTACTGGCTATCGGTATCGTGGTGGACGACGCCATCGTGGTGGTGGAGAACGTCGAG
+||||| ||||| || ||||||||||||||||| ||||||||||||||||| |||||||| 
+CTGGTGCTGGCGATTGGTATCGTGGTGGACGATGCCATCGTGGTGGTGGAAAACGTCGAA
+
+CGTAATATCGAAGAGGGGCTTGCGCCGCTTGCCGCGGCGCATCAGGCGATGCGTGAGGTC
+|| ||||||||||||||||| || || ||||| || |||||||||||||||||||| || 
+CGAAATATCGAAGAGGGGCTCGCCCCACTTGCGGCAGCGCATCAGGCGATGCGTGAAGTG
+
+TCCGGGCCGATTATCGCCATTGCGCTGGTGCTGTGTGCGGTGTTCGTGCCGATGGCGTTT
+||||| |||||||| |||||||||||||||||||||||||| ||||| ||||||||||| 
+TCCGGACCGATTATTGCCATTGCGCTGGTGCTGTGTGCGGTATTCGTTCCGATGGCGTTC
+
+CTCTCCGGGGTCACCGGCCAGTTCTACAAACAGTTCGCGGTGACCATCGCCATCTCGACG
+|||||||| || ||||| ||||||||||| ||||| ||||| || || ||||| || |||
+CTCTCCGGCGTGACCGGTCAGTTCTACAAGCAGTTTGCGGTAACGATAGCCATTTCCACG
+
+GTGATCTCGGCCATCAACTCGCTGACGCTCTCCCCGGCGCTGGCGGCCCTGCTGTTAAAG
+|||||||| || |||||||||||||||||||| || |||||||| || |||||||| |||
+GTGATCTCCGCGATCAACTCGCTGACGCTCTCGCCAGCGCTGGCCGCGCTGCTGTTGAAG
+
+CCGCACGGCGCGAAGAAAGACCTCCCTACCCGGCTGATCGATCGCCTGTTTGGCTGGATT
+||||| |||||   ||||||  |||| |||||||| |||||||| ||||| |||||||||
+CCGCATGGCGCCCCGAAAGATTTCCCGACCCGGCTTATCGATCGTCTGTTCGGCTGGATT
+
+TTCCGTCCGTTTAACCGCTTTTTCCTGCGCAGCTCGAACGGCTATCAGGGACTGGTAGGC
+|||||||||||||||||||||||||  ||||||||||   |||||||||| ||||| |||
+TTCCGTCCGTTTAACCGCTTTTTCCACCGCAGCTCGACTAGCTATCAGGGGCTGGTGGGC
+
+AAAACGCTTGGACGCCGTGGCGCAGTGTTTGCGGTGTACCTGCTGCTGCTCTGCGCCGCT
+|||||||| || || || || |||||||| | ||| ||  |||||||||| ||||| || 
+AAAACGCTCGGCCGACGCGGGGCAGTGTTCGTGGTTTATTTGCTGCTGCTTTGCGCTGCG
+
+GGGGTGATGTTTAAAGTCGTCCCCGGCGGGTTTATTCCCACCCAGGATAAGCTGTATCTC
+|| ||||||||||||| ||| ||||||||||||||||| || |||||||||||||| || 
+GGCGTGATGTTTAAAGCCGTTCCCGGCGGGTTTATTCCGACGCAGGATAAGCTGTACCTG
+
+ATTGGCGGCGTGAAGATGCCGGAAGGGTCGTCGCTGGCGCGCACCGACGCGGTGATCCGC
+|| ||||||||||| ||||||||||| |||||||||||||||||||| ||||||||||||
+ATCGGCGGCGTGAAAATGCCGGAAGGCTCGTCGCTGGCGCGCACCGATGCGGTGATCCGC
+
+AAAATGAGCGAGATCGGGATGAATACCGAAGGGGTCGACTATGCGGTCGCTTTCCCGGGG
+||||||||||| |||||||||||||||||||| || || ||||||||||| || || || 
+AAAATGAGCGAAATCGGGATGAATACCGAAGGCGTGGATTATGCGGTCGCGTTTCCTGGC
+
+CTTAACGCGCTGCAGTTCACCAACACGCCGAATACCGGGACGGTCTTTTTTGGCCTGAAA
+|| || ||||| ||||||||||| |||||||| |||||||||||||| ||||||||||| 
+CTGAATGCGCTCCAGTTCACCAATACGCCGAACACCGGGACGGTCTTCTTTGGCCTGAAG
+
+CCGTTCGACCAGCGCAAACACACGGCGGCGGAAATTAACGCGGAGATCAACGCCAAAATC
+|| ||||||||||| ||||| || ||||||||||| ||||||||||||||||| ||||||
+CCTTTCGACCAGCGTAAACATACTGCGGCGGAAATAAACGCGGAGATCAACGCGAAAATC
+
+GCGCAAATCCAGCAGGGCTTTGGCTTTTCCATCCTGCCGCCGCCGATTTTAGGTCTGGGT
+|||||||||||||||||||||||||| || || |||||||||||||||||||||||||| 
+GCGCAAATCCAGCAGGGCTTTGGCTTCTCGATTCTGCCGCCGCCGATTTTAGGTCTGGGC
+
+CAGGGTTCCGGCTACTCCCTGTACATCCAGGATCGCGGAGGGCTGGGCTATGGCGCGCTG
+||||| || ||||| || |||||||| |||||||| |  || ||||||||||||||||||
+CAGGGATCGGGCTATTCGCTGTACATTCAGGATCGTGCTGGTCTGGGCTATGGCGCGCTG
+
+CAAAGCGCGGTGAATGCGATGTCCGGGGCGATTATGCAGACGCCGGGGATGCACTTCCCG
+|||| |||||||||  | ||||||||||||||||||||||||||||||||||| ||||| 
+CAAAACGCGGTGAACACCATGTCCGGGGCGATTATGCAGACGCCGGGGATGCATTTCCCT
+
+ATCTCGACTTACCAGGCTAACGTGCCGCAGCTGGACGTGCAGGTCGATCGCGATAAGGCG
+||||| || |||||||| ||||| ||||||||||| || ||||| || || |||||||||
+ATCTCAACCTACCAGGCAAACGTTCCGCAGCTGGATGTACAGGTTGACCGTGATAAGGCG
+
+AAAGCGCAGGGGGTATCGCTAACCGATCTGTTCGGTACGCTGCAGACCTATCTCGGCTCG
+||||||||||| || ||||| |||||||| ||||| |||||||| |||||||| ||||||
+AAAGCGCAGGGCGTGTCGCTCACCGATCTCTTCGGGACGCTGCAAACCTATCTGGGCTCG
+
+TCTTATGTCAATGACTTTAACCAGTTCGGGCGTACCTGGCGCGTGATGGCCCAGGCTGAC
+|||||||| |||||||| ||||||||||| || ||||||||||| ||||| ||||| |||
+TCTTATGTGAATGACTTCAACCAGTTCGGTCGCACCTGGCGCGTAATGGCACAGGCCGAC
+
+GGACCATACCGCGAGAGCGTGGAAGATATCGCCAATCTGCGCACCCGCAATAATCAGGGC
+|| |  | |||||| ||||||||||||||||| ||| | |||||||| ||||  ||||| 
+GGGCAGTTCCGCGACAGCGTGGAAGATATCGCGAATTTACGCACCCGTAATAGCCAGGGT
+
+GAAATGGTACCGATCGGCAGTATGGTGAATATCAGTACCACCTACGGGCCGGATCCGGTG
+|||||||| ||||| |||||||||||||| ||||  ||||||||||| ||||| ||||||
+GAAATGGTGCCGATTGGCAGTATGGTGAAAATCACGACCACCTACGGTCCGGACCCGGTG
+
+ATCCGCTACAACGGTTATCCGGCGGCGGACCTGATTGGCGATGCCGATCCGCGGGTCCTC
+|||||||||||||| || ||||||||||| ||||||||||||||||| ||||| || |||
+ATCCGCTACAACGGCTACCCGGCGGCGGATCTGATTGGCGATGCCGACCCGCGCGTGCTC
+
+TCTTCTTCGCAGGCGATGACGCATCTGGAAGAGCTGTCGAAGCAGATCCTGCCGAATGGG
+|||||  |||||||||||||||| ||||| |   |||| ||||||||||||||||| |||
+TCTTCCGCGCAGGCGATGACGCAACTGGACGGTATGTCTAAGCAGATCCTGCCGAACGGG
+
+ATGAATATTGAGTGGACGGATCTCAGCTTCCAGCAGGCCACCCAGGGCAACACGGCGCTG
+||||||||||| |||||||| || ||||||||||||||||||||||||||||||||||||
+ATGAATATTGAATGGACGGACCTGAGCTTCCAGCAGGCCACCCAGGGCAACACGGCGCTG
+
+ATCGTCTTCCCGGTGGCGGTGCTGCTGGCATTCCTCGTACTGGCCGCGCTGTATGAAAGC
+|||||||||||||| |||||||||||||| ||||| || ||||| |||||||||||||||
+ATCGTCTTCCCGGTCGCGGTGCTGCTGGCGTTCCTGGTGCTGGCGGCGCTGTATGAAAGC
+
+TGGACCCTGCCGCTGGCGGTGATCCTTATCGTACCGATGACGATGCTCTCCGCGCTGTTT
+||||| |||||||||||||||||||| ||||| |||||||||||||||||||||||||| 
+TGGACGCTGCCGCTGGCGGTGATCCTCATCGTGCCGATGACGATGCTCTCCGCGCTGTTC
+
+GGCGTCTGGCTGACCGGGGGCGATAACAACGTCTTCGTGCAGGTGGGTCTGGTGGTCCTG
+|||||||||||||||||||||||||||||||||||||||||||| || |||||||| |||
+GGCGTCTGGCTGACCGGGGGCGATAACAACGTCTTCGTGCAGGTAGGGCTGGTGGTACTG
+
+ATGGGCCTGGCCTGTAAAAACGCCATTCTGATCGTCGAGTTTGCCCGCGAGCTGGAGATC
+||||| ||||||||||||||||| ||||| ||||| |||||||||||||||||||| || 
+ATGGGGCTGGCCTGTAAAAACGCGATTCTTATCGTGGAGTTTGCCCGCGAGCTGGAAATT
+
+CAGGGGAAAGGCATCATGGAAGCGGCGCTGGAGGCATGCCGCCTGCGTCTGCGCCCGATC
+||||| |||||||| ||||| || |||||||| || |||||||| ||| | |||||||| 
+CAGGGCAAAGGCATTATGGAGGCCGCGCTGGAAGCGTGCCGCCTACGTTTACGCCCGATT
+
+GTGATGACCTCCATCGCCTTTATCGCCGGGACCATTCCGCTGATCCTCGGCCACGGCGCG
+|| |||||||| ||||||||||| |||||||||||||| |||||||| || ||||| || 
+GTAATGACCTCTATCGCCTTTATTGCCGGGACCATTCCACTGATCCTTGGTCACGGGGCA
+
+GGGGCGGAAGTCCGCGGCGTCACCGGGATCACGGTGTTCTCCGGGATGCTGGGCGTGACG
+||||| ||||| |||||||||||||||||||| |||||| ||||||||||||| ||||||
+GGGGCAGAAGTGCGCGGCGTCACCGGGATCACCGTGTTCGCCGGGATGCTGGGTGTGACG
+
+CTCTTCGGTCTGTTCCTGACGCCGGTGTTTTACGTGACGCTACGGAAACTGGTGACCCGC
+|| || |||||||||||||||||||| |||||||||||||| || ||  | ||||| |||
+CTGTTTGGTCTGTTCCTGACGCCGGTCTTTTACGTGACGCTGCGTAAGTTCGTGACGCGC
+
+AGGAAGCCGGTCCAGGAGGATCTGCCCGCCTAG
+                                 
+GGTAAAGCGGAAAGAGAGGTGTTGCCTGCGTAG
+
+
+OqxA, ID: 86.83 %, Alignment Length/Gene Length: 1177/1176, Coverage: 99.91496598639455, Positions in reference: 1..1176, Contig name: contig_1 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear], Position: 3189753..3190928
+
+ATGAGCCTGCAAAAAACCTGGGGAAACATTCACCTGACCGCGCTCGGCGCGATGATGCTC
+||||||||||||||||||||||| ||| |||| |||| |||| | || | | |  | |||
+ATGAGCCTGCAAAAAACCTGGGGTAACTTTCATCTGAGCGCGATGGGGGTGGTTTTACTC
+
+TCCTTTCTGCTCGTCGGCTGCGACGACAGCGTCGCACAGAATGCTGCGCCTCCCGC-CCC
+|||   || |||||||| ||||| ||||||||||| || ||||| ||||| |  || |||
+TCCGCGCTTCTCGTCGGGTGCGATGACAGCGTCGCGCAAAATGCCGCGCCGCAAGCGCCC
+
+GACGGTCAGCGCCGCTAAGGTGCTGGTGAAGTCGATCAGTCAGTGGGATAGTTTTAACGG
+|   |||||||| ||| | ||| ||||||| || || || |||||||| || ||||||||
+G-TTGTCAGCGCTGCTGACGTGGTGGTGAAATCCATTAGCCAGTGGGACAGCTTTAACGG
+
+TCGCATTGAAGCGGTGGAGAGCGTTCAGCTTCGCCCTCGCGTCTCGGGATACATTGATAA
+|||||||||||||||||| ||||||||||| || || |||||||| || |||||||| ||
+TCGCATTGAAGCGGTGGAAAGCGTTCAGCTGCGTCCGCGCGTCTCCGGCTACATTGAGAA
+
+AGTGAATTACACTGACGGCCAGGAGGTGAAAAAGGGCCAGGTGCTGTTCACGATAGATGA
+|||||||||||| |||||||||||||||||||||||| |||||||||||||||| |||||
+AGTGAATTACACCGACGGCCAGGAGGTGAAAAAGGGCGAGGTGCTGTTCACGATTGATGA
+
+CAGAACCTATCGCGCCGCGCTGGAGCAGGCGCAGGCGGCGTTGGCAAGAGCCAAAACGCA
+| |||||||||||||||||||||| ||||||||||||    |||| ||||||||||||||
+CCGAACCTATCGCGCCGCGCTGGAACAGGCGCAGGCGAACCTGGCGAGAGCCAAAACGCA
+
+GGCCAGCCTCGCGCAAAGCGAGGCGAACCGCACCGATAAATTAGTCCATACCAACCTCGT
+|||||| || |||| ||||||||| ||||| ||||||||||||||| |||||||| | ||
+GGCCAGTCTGGCGCGAAGCGAGGCTAACCGTACCGATAAATTAGTCAATACCAACGTGGT
+
+CTCCCGTGAAGAGTGGGAGCAGCGCCGGTCAGCCGCGGTTCAGGCGCAGGCCGACATTCG
+ ||||| |||||||||||||||||||| || |||||    |||||||||||||| |||||
+GTCCCGCGAAGAGTGGGAGCAGCGCCGTTCCGCCGCTACCCAGGCGCAGGCCGATATTCG
+
+CGCCGCGCAGGCGGCGGTGGATGCCGCGCAGCTTAACCTCGACTTCACCAAAGTGACCGC
+|||||||||||||||||| || || ||||| |||||||||||||||||||||||||||||
+CGCCGCGCAGGCGGCGGTAGACGCTGCGCAACTTAACCTCGACTTCACCAAAGTGACCGC
+
+CCCTATTGACGGCCGCGCCAGCCGGGCGCTGATCACCAGCGGTAACCTGGTCACCGCGGG
+ ||||| ||||| |||||||||||||||||||||||||||||||||||||| || |||||
+GCCTATCGACGGTCGCGCCAGCCGGGCGCTGATCACCAGCGGTAACCTGGTGACGGCGGG
+
+CGACACCGCCAGCGTGCTCACCACCCTGGTCTCGCAAAAGACGGTGTACGTCTACTTTGA
+||||| |||||||||||||||||||||||||||||| || ||||| || |||||||| ||
+CGACAGCGCCAGCGTGCTCACCACCCTGGTCTCGCAGAAAACGGTTTATGTCTACTTCGA
+
+CGTCGACGAGTCAACCTACCTCCACTATCAAAACCTCGCCCGCCGCGGGCAAGGCGCGTC
+||| ||||||||||||||||| |||||||| ||||| |||||| |||||||  | | |||
+CGTGGACGAGTCAACCTACCTTCACTATCAGAACCTGGCCCGCAGCGGGCAGCGGGTGTC
+
+CAGCGATAATCAGGCGCTCCCGGTGGAGATTGGCCTGGTGGGCGAGGAGGGTTACCCCCA
+| | ||| ||  |||||| ||||||||||||||||||  |||||||||||| || |||||
+CGGTGATCATGCGGCGCTGCCGGTGGAGATTGGCCTGACGGGCGAGGAGGGCTATCCCCA
+
+CCAGGGCAAAGTGGATTTTCTCGATAATCAGTTAACGCCGAGTACCGGCACCATCCGCAT
+ ||||||||||||||||| || ||||| ||| | |||||| ||||||| || ||||||||
+TCAGGGCAAAGTGGATTTCCTGGATAACCAGCTCACGCCGGGTACCGGAACGATCCGCAT
+
+GCGTGCGCTGCTGGATAACTCGCAGCGTCTGTTCACGCCGGGGCTGTTTGCCCGCGTGCG
+||| ||||||||||||||||| ||||||| ||||||||| || || ||||||||||||||
+GCGCGCGCTGCTGGATAACTCACAGCGTCAGTTCACGCCTGGACTCTTTGCCCGCGTGCG
+
+TCTGCCGGGCAGCGCAGAGTTCAAAGCCACGCTGATCGACGACAAAGCGGTACTGACCGA
+|||||||||||| || || || |||||||||||  | ||||| || ||||| ||||||||
+TCTGCCGGGCAGTGCGGAATTTAAAGCCACGCTTGTTGACGATAAGGCGGTGCTGACCGA
+
+TCAGGATCGTAAATACGTCTATATCGTTGATAAAGATGGTAAAGCACAGCGCCGCGACAT
+||||||||||||||| || |||||||| |||||||| || ||||| |||||||| |||||
+TCAGGATCGTAAATATGTTTATATCGTGGATAAAGACGGGAAAGCGCAGCGCCGTGACAT
+
+TACCCCAGGGCGGCTGGCAGACGGTTTACGCATCGTTCAGAAGGGGTTGAATCCTGGGGA
+||| || ||||| ||||| ||||||||||| ||||| ||| ||||| ||||||| |||||
+TACGCCCGGGCGTCTGGCCGACGGTTTACGTATCGTACAGCAGGGGCTGAATCCCGGGGA
+
+TAGCGTCATCGTCGACGGCTTACAAAAAGTGTTTATGCCGGGTATGCCGGTTAACGCCAA
+||  ||||||||||| || |||||||||||||||||||||||||||||||||||||| ||
+TAAAGTCATCGTCGATGGTTTACAAAAAGTGTTTATGCCGGGTATGCCGGTTAACGCGAA
+
+AACCGTTGCCATGACCTCCAGCGCCACCCTTAACTGA
+|||||||||||||||| |||||||| |||| ||||||
+AACCGTTGCCATGACCGCCAGCGCCGCCCTCAACTGA
+
+
+##################### sulphonamide #####################
+sul1, ID: 100.00 %, Alignment Length/Gene Length: 840/840, Coverage: 100.0, Positions in reference: 1..840, Contig name: contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear], Position: 58399..59238
+
+ATGGTGACGGTGTTCGGCATTCTGAATCTCACCGAGGACTCCTTCTTCGATGAGAGCCGG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+ATGGTGACGGTGTTCGGCATTCTGAATCTCACCGAGGACTCCTTCTTCGATGAGAGCCGG
+
+CGGCTAGACCCCGCCGGCGCTGTCACCGCGGCGATCGAAATGCTGCGAGTCGGATCAGAC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CGGCTAGACCCCGCCGGCGCTGTCACCGCGGCGATCGAAATGCTGCGAGTCGGATCAGAC
+
+GTCGTGGATGTCGGACCGGCCGCCAGCCATCCGGACGCGAGGCCTGTATCGCCGGCCGAT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GTCGTGGATGTCGGACCGGCCGCCAGCCATCCGGACGCGAGGCCTGTATCGCCGGCCGAT
+
+GAGATCAGACGTATTGCGCCGCTCTTAGACGCCCTGTCCGATCAGATGCACCGTGTTTCA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GAGATCAGACGTATTGCGCCGCTCTTAGACGCCCTGTCCGATCAGATGCACCGTGTTTCA
+
+ATCGACAGCTTCCAACCGGAAACCCAGCGCTATGCGCTCAAGCGCGGCGTGGGCTACCTG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+ATCGACAGCTTCCAACCGGAAACCCAGCGCTATGCGCTCAAGCGCGGCGTGGGCTACCTG
+
+AACGATATCCAAGGATTTCCTGACCCTGCGCTCTATCCCGATATTGCTGAGGCGGACTGC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AACGATATCCAAGGATTTCCTGACCCTGCGCTCTATCCCGATATTGCTGAGGCGGACTGC
+
+AGGCTGGTGGTTATGCACTCAGCGCAGCGGGATGGCATCGCCACCCGCACCGGTCACCTT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AGGCTGGTGGTTATGCACTCAGCGCAGCGGGATGGCATCGCCACCCGCACCGGTCACCTT
+
+CGACCCGAAGACGCGCTCGACGAGATTGTGCGGTTCTTCGAGGCGCGGGTTTCCGCCTTG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CGACCCGAAGACGCGCTCGACGAGATTGTGCGGTTCTTCGAGGCGCGGGTTTCCGCCTTG
+
+CGACGGAGCGGGGTCGCTGCCGACCGGCTCATCCTCGATCCGGGGATGGGATTTTTCTTG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CGACGGAGCGGGGTCGCTGCCGACCGGCTCATCCTCGATCCGGGGATGGGATTTTTCTTG
+
+AGCCCCGCACCGGAAACATCGCTGCACGTGCTGTCGAACCTTCAAAAGCTGAAGTCGGCG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AGCCCCGCACCGGAAACATCGCTGCACGTGCTGTCGAACCTTCAAAAGCTGAAGTCGGCG
+
+TTGGGGCTTCCGCTATTGGTCTCGGTGTCGCGGAAATCCTTCTTGGGCGCCACCGTTGGC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TTGGGGCTTCCGCTATTGGTCTCGGTGTCGCGGAAATCCTTCTTGGGCGCCACCGTTGGC
+
+CTTCCTGTAAAGGATCTGGGTCCAGCGAGCCTTGCGGCGGAACTTCACGCGATCGGCAAT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CTTCCTGTAAAGGATCTGGGTCCAGCGAGCCTTGCGGCGGAACTTCACGCGATCGGCAAT
+
+GGCGCTGACTACGTCCGCACCCACGCGCCTGGAGATCTGCGAAGCGCAATCACCTTCTCG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GGCGCTGACTACGTCCGCACCCACGCGCCTGGAGATCTGCGAAGCGCAATCACCTTCTCG
+
+GAAACCCTCGCGAAATTTCGCAGTCGCGACGCCAGAGACCGAGGGTTAGATCATGCCTAG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GAAACCCTCGCGAAATTTCGCAGTCGCGACGCCAGAGACCGAGGGTTAGATCATGCCTAG
+
+
+sul1, ID: 100.00 %, Alignment Length/Gene Length: 840/840, Coverage: 100.0, Positions in reference: 1..840, Contig name: contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear], Position: 22868..23707
+
+ATGGTGACGGTGTTCGGCATTCTGAATCTCACCGAGGACTCCTTCTTCGATGAGAGCCGG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+ATGGTGACGGTGTTCGGCATTCTGAATCTCACCGAGGACTCCTTCTTCGATGAGAGCCGG
+
+CGGCTAGACCCCGCCGGCGCTGTCACCGCGGCGATCGAAATGCTGCGAGTCGGATCAGAC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CGGCTAGACCCCGCCGGCGCTGTCACCGCGGCGATCGAAATGCTGCGAGTCGGATCAGAC
+
+GTCGTGGATGTCGGACCGGCCGCCAGCCATCCGGACGCGAGGCCTGTATCGCCGGCCGAT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GTCGTGGATGTCGGACCGGCCGCCAGCCATCCGGACGCGAGGCCTGTATCGCCGGCCGAT
+
+GAGATCAGACGTATTGCGCCGCTCTTAGACGCCCTGTCCGATCAGATGCACCGTGTTTCA
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GAGATCAGACGTATTGCGCCGCTCTTAGACGCCCTGTCCGATCAGATGCACCGTGTTTCA
+
+ATCGACAGCTTCCAACCGGAAACCCAGCGCTATGCGCTCAAGCGCGGCGTGGGCTACCTG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+ATCGACAGCTTCCAACCGGAAACCCAGCGCTATGCGCTCAAGCGCGGCGTGGGCTACCTG
+
+AACGATATCCAAGGATTTCCTGACCCTGCGCTCTATCCCGATATTGCTGAGGCGGACTGC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AACGATATCCAAGGATTTCCTGACCCTGCGCTCTATCCCGATATTGCTGAGGCGGACTGC
+
+AGGCTGGTGGTTATGCACTCAGCGCAGCGGGATGGCATCGCCACCCGCACCGGTCACCTT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AGGCTGGTGGTTATGCACTCAGCGCAGCGGGATGGCATCGCCACCCGCACCGGTCACCTT
+
+CGACCCGAAGACGCGCTCGACGAGATTGTGCGGTTCTTCGAGGCGCGGGTTTCCGCCTTG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CGACCCGAAGACGCGCTCGACGAGATTGTGCGGTTCTTCGAGGCGCGGGTTTCCGCCTTG
+
+CGACGGAGCGGGGTCGCTGCCGACCGGCTCATCCTCGATCCGGGGATGGGATTTTTCTTG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CGACGGAGCGGGGTCGCTGCCGACCGGCTCATCCTCGATCCGGGGATGGGATTTTTCTTG
+
+AGCCCCGCACCGGAAACATCGCTGCACGTGCTGTCGAACCTTCAAAAGCTGAAGTCGGCG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+AGCCCCGCACCGGAAACATCGCTGCACGTGCTGTCGAACCTTCAAAAGCTGAAGTCGGCG
+
+TTGGGGCTTCCGCTATTGGTCTCGGTGTCGCGGAAATCCTTCTTGGGCGCCACCGTTGGC
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+TTGGGGCTTCCGCTATTGGTCTCGGTGTCGCGGAAATCCTTCTTGGGCGCCACCGTTGGC
+
+CTTCCTGTAAAGGATCTGGGTCCAGCGAGCCTTGCGGCGGAACTTCACGCGATCGGCAAT
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+CTTCCTGTAAAGGATCTGGGTCCAGCGAGCCTTGCGGCGGAACTTCACGCGATCGGCAAT
+
+GGCGCTGACTACGTCCGCACCCACGCGCCTGGAGATCTGCGAAGCGCAATCACCTTCTCG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GGCGCTGACTACGTCCGCACCCACGCGCCTGGAGATCTGCGAAGCGCAATCACCTTCTCG
+
+GAAACCCTCGCGAAATTTCGCAGTCGCGACGCCAGAGACCGAGGGTTAGATCATGCCTAG
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+GAAACCCTCGCGAAATTTCGCAGTCGCGACGCCAGAGACCGAGGGTTAGATCATGCCTAG
+
+
+##################### tetracycline #####################
+tet(A), ID: 94.92 %, Alignment Length/Gene Length: 1200/1200, Coverage: 100.0, Positions in reference: 1..1200, Contig name: contig_3 [strain=NARACHVIM15-hybrid] [gcode=11] [topology=linear], Position: 40584..41783
+
+GTGAAACCCAACAGACCCCTGATCGTAATTCTGAGCACTGTCGCGCTCGACGCTGTCGGC
+||||||||||||||||||||||||||||| ||| ||||||||||||||||||||||||||
+GTGAAACCCAACAGACCCCTGATCGTAATACTGTGCACTGTCGCGCTCGACGCTGTCGGC
+
+ATCGGCCTGATTATGCCGGTGCTGCCGGGCCTCCTGCGCGATCTGGTTCACTCGAACGAC
+|||||||||||||||||||||||||||||||||||||| |||||||||||||||||||||
+ATCGGCCTGATTATGCCGGTGCTGCCGGGCCTCCTGCGAGATCTGGTTCACTCGAACGAC
+
+GTCACCGCCCACTATGGCATTCTGCTGGCGCTGTATGCGTTGATGCAATTTGCCTGCGCA
+||||||||||||||||||||| ||||||||||||||||||||||||||||||||||||| 
+GTCACCGCCCACTATGGCATTTTGCTGGCGCTGTATGCGTTGATGCAATTTGCCTGCGCG
+
+CCTGTGCTGGGCGCGCTGTCGGATCGTTTCGGGCGGCGGCCGGTCTTGCTCGTCTCGCTG
+||||||||||| ||||| |||||||||||||| |||||||||||||||||||||||||||
+CCTGTGCTGGGTGCGCTATCGGATCGTTTCGGCCGGCGGCCGGTCTTGCTCGTCTCGCTG
+
+GCCGGCGCTGCTGTCGACTACGCCATCATGGCGACGGCGCCTTTCCTTTGGGTTCTCTAT
+ ||||||| ||| |||||||||||||||||||||||||||||||||||||||||||||||
+TCCGGCGCCGCTATCGACTACGCCATCATGGCGACGGCGCCTTTCCTTTGGGTTCTCTAT
+
+ATCGGGCGGATCGTGGCCGGCATCACCGGGGCGACTGGGGCGGTAGCCGGCGCTTATATT
+|||||||| ||||||||||||||||||||||||||||| |||||||||||||| ||||||
+ATCGGGCGCATCGTGGCCGGCATCACCGGGGCGACTGGTGCGGTAGCCGGCGCCTATATT
+
+GCCGATATCACTGATGGCGATGAGCGCGCGCGGCACTTCGGCTTCATGAGCGCCTGTTTC
+||||||||||| ||||| ||||||||||||||| ||||||||||||||||||||||||||
+GCCGATATCACAGATGGGGATGAGCGCGCGCGGTACTTCGGCTTCATGAGCGCCTGTTTC
+
+GGGTTCGGGATGGTCGCGGGACCTGTGCTCGGTGGGCTGATGGGCGGTTTCTCCCCCCAC
+|||||||||||||||||||||||||||||||||||||||||| || ||||||||||||| 
+GGGTTCGGGATGGTCGCGGGACCTGTGCTCGGTGGGCTGATGAGCAGTTTCTCCCCCCAT
+
+GCTCCGTTCTTCGCCGCGGCAGCCTTGAACGGCCTCAATTTCCTGACGGGCTGTTTCCTT
+||||||||||||||||| ||||||||||| |||||||||||||||| ||||  |||||||
+GCTCCGTTCTTCGCCGCAGCAGCCTTGAATGGCCTCAATTTCCTGATGGGCATTTTCCTT
+
+TTGCCGGAGTCGCACAAAGGCGAACGCCGGCCGTTACGCCGGGAGGCTCTCAACCCGCTC
+|||||||||||||||||||||||||| || || |||||||||||||||||||||||||||
+TTGCCGGAGTCGCACAAAGGCGAACGTCGACCATTACGCCGGGAGGCTCTCAACCCGCTC
+
+GCTTCGTTCCGGTGGGCCCGGGGCATGACCGTCGTCGCCGCCCTGATGGCGGTCTTCTTC
+|||||||||||||||| |||||||||||||||| |||||||||||||||| |||||||||
+GCTTCGTTCCGGTGGGTCCGGGGCATGACCGTCATCGCCGCCCTGATGGCTGTCTTCTTC
+
+ATCATGCAACTTGTCGGACAGGTGCCGGCCGCGCTTTGGGTCATTTTCGGCGAGGATCGC
+||||||||||| |||||||||| ||||||| ||||||||||||| |||||||||||||||
+ATCATGCAACTCGTCGGACAGGCGCCGGCCACGCTTTGGGTCATCTTCGGCGAGGATCGC
+
+TTTCACTGGGACGCGACCACGATCGGCATTTCGCTTGCCGCATTTGGCATTCTGCATTCA
+||||| |||||| ||| |  ||||||||||||||||||||||||||| ||||| ||||||
+TTTCATTGGGACACGAGCTTGATCGGCATTTCGCTTGCCGCATTTGGTATTCTACATTCA
+
+CTCGCCCAGGCAATGATCACCGGCCCTGTAGCCGCCCGGCTCGGCGAAAGGCGGGCACTC
+|||||||||||||||||||||||||||||| || || |||||||||||||||||||||||
+CTCGCCCAGGCAATGATCACCGGCCCTGTAACCACCAGGCTCGGCGAAAGGCGGGCACTC
+
+ATGCTCGGAATGATTGCCGACGGCACAGGCTACATCCTGCTTGCCTTCGCGACACGGGGA
+|||||||||||||||||||||||| |||||||||||||||||||||| |||||| |||||
+ATGCTCGGAATGATTGCCGACGGCGCAGGCTACATCCTGCTTGCCTTGGCGACAAGGGGA
+
+TGGATGGCGTTCCCGATCATGGTCCTGCTTGCTTCGGGTGGCATCGGAATGCCGGCGCTG
+||||||||||||||||| ||||||||||||||||||||||||||||||||||||||||||
+TGGATGGCGTTCCCGATTATGGTCCTGCTTGCTTCGGGTGGCATCGGAATGCCGGCGCTG
+
+CAAGCAATGTTGTCCAGGCAGGTGGATGAGGAACGTCAGGGGCAGCTGCAAGGCTCACTG
+|||||| |||||||||||||||| ||||||||||||||||||||||| ||||| || || 
+CAAGCAGTGTTGTCCAGGCAGGTAGATGAGGAACGTCAGGGGCAGCTTCAAGGATCTCTT
+
+GCGGCGCTCACCAGCCTGACCTCGATCGTCGGACCCCTCCTCTTCACGGCGATCTATGCG
+|||||||||||||||||||||||||||||||| |||||||||||||||||||||||||||
+GCGGCGCTCACCAGCCTGACCTCGATCGTCGGGCCCCTCCTCTTCACGGCGATCTATGCG
+
+GCTTCTATAACAACGTGGAACGGGTGGGCATGGATTGCAGGCGCTGCCCTCTACTTGCTC
+|| |||||||||||||||||||||||||||||||||||||| || |||||||||||||||
+GCCTCTATAACAACGTGGAACGGGTGGGCATGGATTGCAGGTGCCGCCCTCTACTTGCTC
+
+TGCCTGCCGGCGCTGCGTCGCGGGCTTTGGAGCGGCGCAGGGCAACGAGCCGATCGCTGA
+|||||||||||||||||||||||| |||||||||||| ||||||||||||||||||||||
+TGCCTGCCGGCGCTGCGTCGCGGGTTTTGGAGCGGCGTAGGGCAACGAGCCGATCGCTGA
+
+
